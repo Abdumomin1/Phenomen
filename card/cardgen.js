@@ -19,7 +19,7 @@
 
   /** Оформление по умолчанию. Характеристик здесь нет — они только из data/collections.json. */
   var DEFAULT_BRANDS = {
-    'Эггер Гагарин': { logo: 'logo-egger.png', name: 'ЭГГЕР', title: '{art} {decor}', bevelYes: 'С фаской', bevelNo: 'Без Фаски' },
+    'Эггер Гагарин': { logo: 'logo-egger-official.png', logoSource: 'https://www.egger-russia.ru/', name: 'ЭГГЕР', title: '{art} {decor}', bevelYes: 'С фаской', bevelNo: 'Без Фаски' },
   };
 
   var AC_BY_CLASS = { 31: 'AC3', 32: 'AC4', 33: 'AC5', 34: 'AC6' };

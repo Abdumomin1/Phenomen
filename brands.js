@@ -17,8 +17,8 @@
  */
 window.BRANDS = {
   'Эггер Гагарин': {
-    // logo-egger.png взят с готовых карточек, источник неизвестен — не рисуется, пока нет официального файла.
-    logo: 'logo-egger.png', logoSource: '', name: 'ЭГГЕР', title: '{art} {decor}',
+    // Файл прислал владелец 12.12.2026, совпадает с логотипом в шапке egger-russia.ru (сверено по снимку сайта).
+    logo: 'logo-egger-official.png', logoSource: 'https://www.egger-russia.ru/', name: 'ЭГГЕР', title: '{art} {decor}',
     // E1 был взят с готовых карточек, не с сайта завода. Вернуть, когда будет источник.
     extraTop: 'Класс Эко', extraBottom: 'Безопасности', extraValue: 'E1', extraGreen: true, extraSource: '',
     bevelYes: 'С фаской', bevelNo: 'Без Фаски',
@@ -30,7 +30,11 @@ window.BRANDS = {
     bevelYes: 'Фаска V4|с 4-х сторон', bevelNo: 'Без Фаски',
   },
   'Ultrafloor': { name: 'ULTRAFLOOR', title: '{art} {decor}' },
-  'Свисс Кроно': { name: 'SWISS KRONO', title: '{art} {decor}', bevelYes: 'Фаска V4|с 4-х сторон' },
+  'Свисс Кроно': {
+    // Файл прислал владелец 12.12.2026, совпадает с логотипом в шапке swisskrono.ru (сверено по снимку сайта).
+    logo: 'logo-swisskrono.png', logoSource: 'https://swisskrono.ru/',
+    name: 'SWISS KRONO', title: '{art} {decor}', bevelYes: 'Фаска V4|с 4-х сторон',
+  },
   'Кроношпан Егорьевск': { name: 'KRONOSPAN', title: '{art} {decor}' },
   'Кроношпан Сморгонь': { name: 'KRONOSPAN', title: '{art} {decor}' },
   'AGT': { name: 'AGT', title: '{art} {decor}' },
