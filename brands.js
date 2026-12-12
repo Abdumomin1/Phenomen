@@ -47,9 +47,13 @@ window.BRANDS = {
     // Файл прислал владелец 12.12.2026, совпадает с логотипом в шапке kronotex.ru (сверено по снимку сайта).
     logo: 'logo-kronotex.png', logoSource: 'https://www.kronotex.ru/', name: 'KRONOTEX', title: '{art} {decor}',
   },
-  // Логотип card/logo-kronopol.png не подключён: kronopol-russia.ru — магазин, а файл KronoPol_Logo_RGB
-  // на swisskrono.com/pl-en/products/flooring/ сверить не удалось (сайт не отдаёт картинку).
-  'Кронопол': { name: 'KRONOPOL', title: '{art} {decor}' },
+  'Кронопол': {
+    // Файл прислал владелец 12.12.2026. На swisskrono.com/pl-en/products/flooring/ есть KronoPol_Logo_RGB,
+    // но сайт не отдал картинку для сверки; файл сделан по тому же образцу, что сверенный KRONOTEX.
+    // Подключён по решению владельца 12.12.2026.
+    logo: 'logo-kronopol.png', logoSource: 'https://www.swisskrono.com/pl-en/products/flooring/ (решение владельца)',
+    name: 'KRONOPOL', title: '{art} {decor}',
+  },
   'Бамонт': {
     // Только надпись JOSS BEAUMONT из логотипа завода (решение владельца 12.12.2026): без «est 2016» и подписи.
     // Надпись совпадает с шапкой jossbeaumont.ru. Исходник — docs/logo-candidates/joss-beaumont.png.
