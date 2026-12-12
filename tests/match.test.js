@@ -44,6 +44,24 @@ test('registry photo is matched by its factory and article, not by file name', (
   assert.strictEqual(none.list.length, 0);
 });
 
+test('registry photo taken from one collection page goes only to that collection', () => {
+  const r = M.matchRegistered({ factory: 'Свисс Кроно', art: '3280', decor: 'Дуб Монталь', coll: 'coll2' }, P);
+  assert.strictEqual(r.list.length, 1);
+  assert.strictEqual(r.list[0].p.coll, 'Coll2');
+  assert.ok(r.list[0].on);
+  const other = M.matchRegistered({ factory: 'Свисс Кроно', art: '3280', decor: 'Дуб Монталь', coll: 'Mediator' }, P);
+  assert.strictEqual(other.list.length, 0);
+});
+
+test('registry photo whose decor differs from the catalog row is not ticked', () => {
+  const r = M.matchRegistered({ factory: 'Свисс Кроно', art: '3280', decor: 'Дуб Монталь', coll: 'Coll' }, P);
+  assert.strictEqual(r.list.length, 1);
+  assert.strictEqual(r.list[0].on, false);
+  assert.ok(r.warn.includes('Дуб Джереми'));
+  const swapped = M.matchRegistered({ factory: 'Эггер Гагарин', art: 'EPL265', decor: 'Айвори Дуб Уэно' }, P);
+  assert.ok(swapped.list.every((x) => x.on));
+});
+
 test('registry photo without article (Joss Beaumont) is matched by decor', () => {
   const r = M.matchRegistered({ factory: 'Бамонт', art: '', decor: 'Бисмарк' }, P);
   assert.strictEqual(r.list.length, 1);

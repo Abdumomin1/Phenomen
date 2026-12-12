@@ -80,7 +80,7 @@ def slug(text):
     return re.sub(r"[\\/:*?\"<>|]+", " ", text).strip()
 
 
-def add(factory, art, decor, page, image, expect=None, fetch=get, today=None):
+def add(factory, art, decor, page, image, expect=None, fetch=get, today=None, coll=""):
     sites = json.loads(SITES.read_text(encoding="utf-8"))["sites"]
     check_hosts(factory, page, image, sites)          # before any request: never download from elsewhere
     try:
@@ -100,7 +100,7 @@ def add(factory, art, decor, page, image, expect=None, fetch=get, today=None):
     im.save(buf, "JPEG", quality=90, optimize=True)
     data = buf.getvalue()
 
-    rel = Path("photos") / slug(factory) / (" ".join(x for x in (slug(art), slug(decor)) if x) + ".jpg")
+    rel = Path("photos") / slug(factory) / (" ".join(x for x in (slug(art), slug(decor), slug(coll)) if x) + ".jpg")
     (ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
     (ROOT / rel).write_bytes(data)
     entry = {
@@ -108,6 +108,8 @@ def add(factory, art, decor, page, image, expect=None, fetch=get, today=None):
         "factory": factory, "art": art, "decor": decor, "page": page, "image": image,
         "downloaded": (today or datetime.date.today()).strftime("%d.%m.%Y"),
     }
+    if coll:   # photo from one collection's page: the generator gives it only to that collection
+        entry["coll"] = coll
     reg = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {"photos": []}
     reg["photos"] = [e for e in reg["photos"] if e["file"] != entry["file"]] + [entry]
     reg["photos"].sort(key=lambda e: (e["factory"], e["art"]))
@@ -122,10 +124,11 @@ def main(argv=None):
     ap.add_argument("--decor", required=True, help="название декора как на сайте завода")
     ap.add_argument("--page", required=True, help="страница декора на сайте завода")
     ap.add_argument("--image", required=True, help="адрес фото с этой страницы")
+    ap.add_argument("--coll", default="", help="коллекция, если фото подходит только ей (как в «Каталоге»)")
     ap.add_argument("--expect", help="текст, который должен быть на странице (по умолчанию — артикул, без него — декор)")
     a = ap.parse_args(argv)
     try:
-        e = add(a.factory, a.art, a.decor, a.page, a.image, a.expect)
+        e = add(a.factory, a.art, a.decor, a.page, a.image, a.expect, coll=a.coll)
     except Refused as err:
         print(f"Не записано: {err}", file=sys.stderr)
         return 1

@@ -56,3 +56,10 @@ def test_refused(repo, page, image, art, why):
     assert not (repo / "photos" / "manifest.json").exists()
     if why == "официальный сайт":
         assert calls == []          # nothing is downloaded from a non-official host
+
+
+def test_collection_is_recorded_when_photo_fits_one_collection(repo):
+    e = add_photo.add("Эггер Гагарин", "EPL265", "Дуб Уэно Айвори", PAGE, IMAGE, fetch=fake, coll="Large")
+    assert e["coll"] == "Large" and e["file"].endswith("Large.jpg")
+    e2 = add_photo.add("Эггер Гагарин", "EPL265", "Дуб Уэно Айвори", PAGE, IMAGE, fetch=fake)
+    assert "coll" not in e2

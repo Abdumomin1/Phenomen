@@ -234,6 +234,7 @@
   /**
    * Товары для фото из реестра (photos/manifest.json). Завод и артикул записаны со страницы завода,
    * имя файла не важно. Если у артикула несколько декоров — сужаем по названию декора со страницы.
+   * Если в записи есть коллекция (coll) — фото только для товаров этой коллекции.
    */
   function matchRegistered(entry, products) {
     var key = up(entry.art).replace(/[^0-9A-Z]/g, '');
@@ -242,13 +243,34 @@
       var d = decorKey(entry.decor);
       found = products.filter(function (p) { return p.factory === entry.factory && decorKey(p.decor) === d; });
     }
+    // Фото снято со страницы одной коллекции: тот же номер декора в другой коллекции — другая доска
+    // (длина, фаска), поэтому фото идёт только товарам этой коллекции (правило 4 о формате на фото).
+    if (entry.coll) {
+      var ck = decorKey(entry.coll);
+      found = found.filter(function (p) { return decorKey(p.coll) === ck; });
+    }
     if (entry.decor && found.length > 1) {
       var dk = decorKey(entry.decor);
       var same = found.filter(function (p) { var pk = decorKey(p.decor); return pk && (dk.indexOf(pk) >= 0 || pk.indexOf(dk) >= 0); });
       if (same.length) found = same;
     }
     if (!found.length) return { list: [], note: 'товара с этим артикулом завода нет в таблице «Каталог»' };
-    return decide(found, false);
+    var r = decide(found, false);
+    // Декор на сайте завода и в каталоге должен быть один и тот же (порядок слов не важен).
+    // Иначе фото «Дуб Монталь» могло бы уйти на строку каталога «Дуб Джереми» с тем же артикулом.
+    if (entry.decor) {
+      var words = function (s) { return decorKey(s).split(' ').filter(Boolean).sort().join(' '); };
+      var ew = words(entry.decor), differ = [];
+      r.list.forEach(function (x) {
+        var pw = words(x.p.decor);
+        if (pw && ew && pw.indexOf(ew) < 0 && ew.indexOf(pw) < 0) { x.on = false; differ.push(x.p.decor); }
+      });
+      if (differ.length) {
+        r.warn = 'на сайте завода декор «' + entry.decor + '», в каталоге «' + differ.join('», «') +
+          '» — не отмечаю, проверьте' + (r.warn ? '; ' + r.warn : '');
+      }
+    }
+    return r;
   }
 
   /** Строка справочника коллекций (data/collections.json) для товара: точное совпадение завода и коллекции. */
