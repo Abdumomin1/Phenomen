@@ -36,10 +36,8 @@
 - AGT → `card/logo-agt.png`, `logoSource: https://www.agt.com.tr/` (второй пакет логотипов, тоже 12.12.2026).
   Белый фон исходника убран, внутренний квадрат и просветы в буквах теперь прозрачные.
 - ZADOOR → `card/logo-zadoor.png`, совпадает с za-door.ru. Тоже двери, как PORTIKA: в `brands.js` не подключён.
-- JOSS BEAUMONT — **не подключён**: в файле владельца подпись «Завод ламинированных полов», а в шапке
-  jossbeaumont.ru сейчас «Завод ламинированных деревянных полов» (третья строка). Нужен актуальный файл
-  с сайта или решение владельца. Подпись при высоте плашки ~76 px всё равно не читается — возможно,
-  стоит взять только надпись JOSS BEAUMONT, если завод так разрешает.
+- JOSS BEAUMONT → `card/logo-joss-beaumont.png`, подключён. По решению владельца только надпись JOSS BEAUMONT,
+  без «est 2016», подписи про завод и черты. Надпись совпадает с jossbeaumont.ru.
 - KRONOTEX → `card/logo-kronotex.png`, `logoSource: https://www.kronotex.ru/` (третий пакет, 12.12.2026).
 - ULTRAFLOOR → `card/logo-ultrafloor.png`, **не подключён**. Стиль тот же, что у логотипа ultradecor
   (сайт бренда, раздел ULTRAFLOOR), но самого логотипа «ultrafloor» на ultradecor.com нет: источник не найден.

@@ -51,8 +51,9 @@ window.BRANDS = {
   // на swisskrono.com/pl-en/products/flooring/ сверить не удалось (сайт не отдаёт картинку).
   'Кронопол': { name: 'KRONOPOL', title: '{art} {decor}' },
   'Бамонт': {
-    // Логотип не подключён: в файле владельца подпись «Завод ламинированных полов», а на jossbeaumont.ru
-    // сейчас «Завод ламинированных деревянных полов». Исходник — docs/logo-candidates/joss-beaumont.png.
+    // Только надпись JOSS BEAUMONT из логотипа завода (решение владельца 12.12.2026): без «est 2016» и подписи.
+    // Надпись совпадает с шапкой jossbeaumont.ru. Исходник — docs/logo-candidates/joss-beaumont.png.
+    logo: 'logo-joss-beaumont.png', logoSource: 'https://jossbeaumont.ru/',
     name: 'JOSS BEAUMONT', title: '{coll} {decor}',
     // E0 есть на jossbeaumont.ru, но сайт описывает новую партию (34 класс). Партии Maff старше (33 класс),
     // поэтому E0 для них не подтверждён. Решение владельца 12.12.2026.
