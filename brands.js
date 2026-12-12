@@ -59,6 +59,9 @@ window.BRANDS = {
     extraTop: 'Класс Эко', extraBottom: 'Безопасности', extraValue: 'E0', extraGreen: true, extraSource: '',
     bevelYes: 'Фаска 4V|с 4-х сторон',
   },
-  'Melodia': { name: 'MELODIA', title: '{art} {decor}' },
+  'Melodia': {
+    // Собственная торговая марка Maff: логотип принадлежит Maff, файл дал владелец 12.12.2026.
+    logo: 'logo-melodia.png', logoSource: 'СТМ Maff — файл владельца марки (12.12.2026)', name: 'MELODIA', title: '{art} {decor}',
+  },
   'Caravan': { name: 'CARAVAN', title: '{art} {decor}' },
 };
