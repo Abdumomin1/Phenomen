@@ -11,13 +11,873 @@
    "downloaded": "12.12.2026"
   },
   {
+   "file": "photos/Эггер Гагарин/EHL014 Дуб Куримо.jpg",
+   "sha256": "eb25122c8245b7b74e4d264f18cd8329ae6e64a329410a6d9a5b064c60957d2c",
+   "factory": "Эггер Гагарин",
+   "art": "EHL014",
+   "decor": "Дуб Куримо",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl014-kurimo-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/8d1/1mbxddxzh6u4htqw53xgmvfymfxlk2pu.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL015 Дуб Тосколано светлый.jpg",
+   "sha256": "df60f0da56bd67fb1623ffcc1abf4c0d259598c7e4935c8fa3ac8364ce88e453",
+   "factory": "Эггер Гагарин",
+   "art": "EHL015",
+   "decor": "Дуб Тосколано светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl015-toscolano-oak-light/",
+   "image": "https://www.egger-russia.ru/upload/iblock/36f/kaiq07ynqaczuxqn75vxjx8w9vjl92ix.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL016 Дуб Тосколано натуральный.jpg",
+   "sha256": "9b2641a71fe053a771c3234f0d454c4cd6aee6bb47f6c04737fc3b11cb9fb2c8",
+   "factory": "Эггер Гагарин",
+   "art": "EHL016",
+   "decor": "Дуб Тосколано натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl016-toscolano-oak-nature/",
+   "image": "https://www.egger-russia.ru/upload/iblock/82f/3tlomwlfzcwmdyv7wqqegufoyex6pelm.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL017 Сосна Касцина.jpg",
+   "sha256": "00d7e6b27e7ebcd906fdc08d662821a71ece91c0389fc124a36ae622016101f0",
+   "factory": "Эггер Гагарин",
+   "art": "EHL017",
+   "decor": "Сосна Касцина",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl017-cascina-pine/",
+   "image": "https://www.egger-russia.ru/upload/iblock/60d/xazvdva0qqp15qqq101qpdu1oav20fpk.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL032 Дуб Альвадос.jpg",
+   "sha256": "0e87a39005b1b5261ff214967d8774afdc470e57c4bb5233ffa204a11ea177cf",
+   "factory": "Эггер Гагарин",
+   "art": "EHL032",
+   "decor": "Дуб Альвадос",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl032-alvados-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/4e0/xtzyynfq4jlxa7cq22axrxxnw7kbactg.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL038 Дуб Седан.jpg",
+   "sha256": "143ddb22334dc6869e6b3265227196bcd4de4516ca0948921f520578973fde71",
+   "factory": "Эггер Гагарин",
+   "art": "EHL038",
+   "decor": "Дуб Седан",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl038-sedan-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/f74/qfqv67j3u45kif13sez10ui5ecd58ti9.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL039 Дуб паркетный.jpg",
+   "sha256": "2688a92ad57d8e342b2f225942d04c7a9c1046c08b94aac6f37d9b514cc85e13",
+   "factory": "Эггер Гагарин",
+   "art": "EHL039",
+   "decor": "Дуб паркетный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl039-parquet-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/e57/nwqo4xhvrhi6zlgnhaeu8nav8k3fjmcb.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL077 Дуб Тосколано табак.jpg",
+   "sha256": "40fdc933b1f06b2763a67d09e72dc65d3bf0f4e3074063ae7297ac7be276c7f1",
+   "factory": "Эггер Гагарин",
+   "art": "EHL077",
+   "decor": "Дуб Тосколано табак",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl077-toscolano-oak-tobacco/",
+   "image": "https://www.egger-russia.ru/upload/iblock/5c7/1s427t5hfk0xv7d93nxu1c7wqqv1kn5d.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL098 Дуб Тосколано белый.jpg",
+   "sha256": "57d12774c0c144871df4eb105355a9726fe986111fc673ef64155c4bd6c2b3c8",
+   "factory": "Эггер Гагарин",
+   "art": "EHL098",
+   "decor": "Дуб Тосколано белый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl098-white-toscolano-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/61e/ytgy413w5wbqasz8423i5jtnpslws13k.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL103 Дуб Брукс медовый.jpg",
+   "sha256": "ce61d2270d440ded674785a61ca3cb1cf2177d4c574cdde5e55cd66926ec4c3b",
+   "factory": "Эггер Гагарин",
+   "art": "EHL103",
+   "decor": "Дуб Брукс медовый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl103-honey-brook-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/600/nfoinmxla9axo9ychy9dwn2wubawpleh.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL105 Дуб Крестон белый.jpg",
+   "sha256": "5e97b7fdd56f4e662cba9cb2a465bcfa9460e858da03158c71e1883159d6bf21",
+   "factory": "Эггер Гагарин",
+   "art": "EHL105",
+   "decor": "Дуб Крестон белый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl105-white-creston-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/8d5/9a7biq6g8mp1ex5hfk1sln275sks12f5.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL111 Дуб Равенна.jpg",
+   "sha256": "a3e86eabb90784590977181b5c1a9d74068a9acf412934a4cca0e8b6bdfabbe9",
+   "factory": "Эггер Гагарин",
+   "art": "EHL111",
+   "decor": "Дуб Равенна",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl111-ravenna-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/576/11jkv7vp6fk6gxa1du7xgwg32dhjj07w.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL120 Дуб Патока.jpg",
+   "sha256": "7810abd6e4d5966ba13f466880645f417d11faa837651cd64898fc9d033b3492",
+   "factory": "Эггер Гагарин",
+   "art": "EHL120",
+   "decor": "Дуб Патока",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl120-patoka-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/cc3/3l5z2yxhs30vb0su92y98495me05c3sx.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL122 Дуб Ривалго белый.jpg",
+   "sha256": "e359cf204b6fab9440fefec60e5aa7ffcb77e3fa65bdb5c92d45c4e61ae0a560",
+   "factory": "Эггер Гагарин",
+   "art": "EHL122",
+   "decor": "Дуб Ривалго белый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl122-rivalgo-oak-white/",
+   "image": "https://www.egger-russia.ru/upload/iblock/939/praege9flhu0rpnm3l5o3aedl953h1q6.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL132 Дуб Ставерн.jpg",
+   "sha256": "c774da96ab5af1511c3a726ff124672a199e6cbd99c1201c1c43ebe195a0e9f9",
+   "factory": "Эггер Гагарин",
+   "art": "EHL132",
+   "decor": "Дуб Ставерн",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl132-stavern-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/b27/bzbqh3fvbbehwbqmvt04ssbtezpx2nlk.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL134 Дуб Репино серый.jpg",
+   "sha256": "eabf24f13c44769691d97605a0ad8583160e1a1cb23b8339be3f78634a3a91a3",
+   "factory": "Эггер Гагарин",
+   "art": "EHL134",
+   "decor": "Дуб Репино серый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl134-grey-repino-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/749/pziaxzacwsrvtwk382d3ojkm19g62s2n.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL135 Дуб Репино.jpg",
+   "sha256": "bf71cab412677b5380884bbfd6212709d0e7d4ae84ba157858d963165614897b",
+   "factory": "Эггер Гагарин",
+   "art": "EHL135",
+   "decor": "Дуб Репино",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl135-repino-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/9c9/ctnakv0gkwj4owdvczpmd8x0eguh5rpd.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL140 Дуб Церматт светлый.jpg",
+   "sha256": "eeda308dc32e013926cfe36af8e323f70c8db48346b3fa894f5670dac7e0f303",
+   "factory": "Эггер Гагарин",
+   "art": "EHL140",
+   "decor": "Дуб Церматт светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl140-light-zermatt-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/a36/9i9bhum04bg48cqcze9htw0ue97xiyzn.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL145 Дуб Элва серый.jpg",
+   "sha256": "ff1d014a146a585fe8fbe81a62ee04c31143c8dd8d4085a96ccfc396eca48aed",
+   "factory": "Эггер Гагарин",
+   "art": "EHL145",
+   "decor": "Дуб Элва серый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl145-grey-elva-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/2cd/r985bh1fim6e3qf4z43nzi5lb7zo1qwm.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL146 Дуб Элва натуральный.jpg",
+   "sha256": "a1372b62895c4c9c5af5df8aea727351c22ad6f5c10058f12243b9a06d257dea",
+   "factory": "Эггер Гагарин",
+   "art": "EHL146",
+   "decor": "Дуб Элва натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl146-natural-elva-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/6d7/sl86nuwuhhl0q5mfc512ljngrj1yhkv0.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL158 Дуб Честер натуральный.jpg",
+   "sha256": "4c46b1ea4e7f8ad8df33028ee9a044028560d31aae6103db8d426e2ca358232a",
+   "factory": "Эггер Гагарин",
+   "art": "EHL158",
+   "decor": "Дуб Честер натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl158-natural_chester_oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/e4c/wyhj00ky0k4ar56uemmq14cokcm1nf2l.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL159 Дуб Честер коричневый.jpg",
+   "sha256": "17b55e70f5773ed1114da087650c7d64b0154cab94d561072c0bc3499fe7cbf2",
+   "factory": "Эггер Гагарин",
+   "art": "EHL159",
+   "decor": "Дуб Честер коричневый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl159-brown-chesteroak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/4e9/edp9rb5pjzdfzcni3ghug1uwqj25o8qm.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL185 Дуб Матера медовый.jpg",
+   "sha256": "722f1daf2150c6becb53b8390a0eda2e0275497ac432ec53fde6fb6d1b7186db",
+   "factory": "Эггер Гагарин",
+   "art": "EHL185",
+   "decor": "Дуб Матера медовый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl185-matera-oak-honey/",
+   "image": "https://www.egger-russia.ru/upload/iblock/3e7/bvx153qvb0en9dh1pj1nqbpitv0cqb0o.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL194 Дуб Маньяра натуральный.jpg",
+   "sha256": "f26f5351a8c5106eea10239413456e4b42483aa7f1118e98f59ef747fd5d2aa0",
+   "factory": "Эггер Гагарин",
+   "art": "EHL194",
+   "decor": "Дуб Маньяра натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl194-manyara-oak-natural/",
+   "image": "https://www.egger-russia.ru/upload/iblock/13c/xyxwfypo90n91c6fqor6sd5xki80c3ro.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL201 Дуб Маджуро светлый.jpg",
+   "sha256": "1dd1525d0aeeb0b05e249b283ade277b7a6a024aa6d378606b0e27fe17d5ed32",
+   "factory": "Эггер Гагарин",
+   "art": "EHL201",
+   "decor": "Дуб Маджуро светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl201-light-majuro-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/c95/vc0ap82h3h0ehvb8qanexqearqjzhkz9.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL204 Дуб Крейдл серый.jpg",
+   "sha256": "2cbc6a9f0b41b055c9fe9c81a06df4e1563a204228defa571597fe94f46f9b8e",
+   "factory": "Эггер Гагарин",
+   "art": "EHL204",
+   "decor": "Дуб Крейдл серый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl204-kreidl-oak-gray/",
+   "image": "https://www.egger-russia.ru/upload/iblock/fbe/g83kdhha32abzkxa7sa4x3vqwxfd1dxi.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL211 Дуб Крейдл коричневый.jpg",
+   "sha256": "ae222544bb6bbe98cb22d308731e9d1bef5b3b2f2c89d2799a961c9d57d81ead",
+   "factory": "Эггер Гагарин",
+   "art": "EHL211",
+   "decor": "Дуб Крейдл коричневый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl211-kreidl-oak-brown/",
+   "image": "https://www.egger-russia.ru/upload/iblock/fe7/jjmlyeq2h2s2k8er1ydeut49pudt2jbp.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL225 Дуб Сан-Тадео натуральный.jpg",
+   "sha256": "eb1d04a56750000e970c5ae59dffeafda81468a462fea8fabd728073d2156a14",
+   "factory": "Эггер Гагарин",
+   "art": "EHL225",
+   "decor": "Дуб Сан-Тадео натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl225-san-tadeo_oak_natural/",
+   "image": "https://www.egger-russia.ru/upload/iblock/b27/mfmvm1yuso8hwjwk22r0pwwei44ru41s.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL233 Дуб Оротава Песочный.jpg",
+   "sha256": "5ea1f91eaf17dd72e5f54542060465508dc188b07219383341bf43e31ff626e8",
+   "factory": "Эггер Гагарин",
+   "art": "EHL233",
+   "decor": "Дуб Оротава Песочный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl233-sand-orotava-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/62d/4ql6p1c5667knvq0o3ut22ewdn49sx39.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL234 Дуб Оротава Натуральный.jpg",
+   "sha256": "3a9e8194047f7bdcec696fdb41ade70d15c044492b2f3b24168d1e49f1b52c53",
+   "factory": "Эггер Гагарин",
+   "art": "EHL234",
+   "decor": "Дуб Оротава Натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl234-natural-orotava-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/9aa/ajntv3ot0ye1px2gsyyj7kjuzxa4z6by.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL235 Дуб Барония Светлый.jpg",
+   "sha256": "0d64927c97883e205eab1355293f7edb2eb0c9375f00f90dca4344228b727cf3",
+   "factory": "Эггер Гагарин",
+   "art": "EHL235",
+   "decor": "Дуб Барония Светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl235-light-baronia-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/55c/75m5efw3q33tkl6ct2r3qs4z47ip1xvz.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL236 Дуб Канди Бежевый.jpg",
+   "sha256": "64c64df5d9397528cab58960b61328e19413f10d038ad4efbed4a8ca7ba5cb6b",
+   "factory": "Эггер Гагарин",
+   "art": "EHL236",
+   "decor": "Дуб Канди Бежевый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl236-beige-kandy-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/2b7/9093917zc4rp6w1mvroakqrd37h6ixbk.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL237 Дуб Румчорр медовый.jpg",
+   "sha256": "97a15db9486cd769a45137365e232e6ae3f5bd446447faae9d43f0fa5742ea6f",
+   "factory": "Эггер Гагарин",
+   "art": "EHL237",
+   "decor": "Дуб Румчорр медовый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl237-honey-rumchorr-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/272/s3zpe7vfy01fbv0duv00svyf451lx99l.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL238 Дуб Румчорр Натуральный.jpg",
+   "sha256": "0f3a9ce8fc5d001f41119c285f2879d08ccdd7c1129a86b168ad07dd841f1b4c",
+   "factory": "Эггер Гагарин",
+   "art": "EHL238",
+   "decor": "Дуб Румчорр Натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl238-natural-rumchorr-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/582/v3b6jvkvo84d4n18opfugwcvleetq3km.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL239 Дуб Канди Браун.jpg",
+   "sha256": "a5322505d7481b7b20201e7764cc9cb695a3ea56b8d3db3820eedf5ad826b84d",
+   "factory": "Эггер Гагарин",
+   "art": "EHL239",
+   "decor": "Дуб Канди Браун",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl239-brown-kandy-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/b79/qc6prfdcggmqi2wd8zwmjv0juf442ybe.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL240 Дуб Канди Натуральный.jpg",
+   "sha256": "e1e619ad60c472156a44ca497cb9a6545b5e236f6fe240fe60ade63c86cfb564",
+   "factory": "Эггер Гагарин",
+   "art": "EHL240",
+   "decor": "Дуб Канди Натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl240-natural-kandy-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/ad0/shghse0togqe7lv5t6bgemti9xy98ulu.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL241 Дуб Барония Песочный.jpg",
+   "sha256": "39097d3b261b1ce05b279aa990271733327144079718827779388fa230e0ce5f",
+   "factory": "Эггер Гагарин",
+   "art": "EHL241",
+   "decor": "Дуб Барония Песочный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl241-sand-baronia-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/c62/a1wcx9lcb34t7q13rskwne3i4vnrm2t3.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL242 Дуб Барония Серый.jpg",
+   "sha256": "fe1d874afd01a5ee3708967ba8e4f6e5dcc94f6c5b767ed6f6cb01dd959d142a",
+   "factory": "Эггер Гагарин",
+   "art": "EHL242",
+   "decor": "Дуб Барония Серый",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl242-grey-baronia-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/903/r90d5fkiw97b67bz3m665hgifvvw0slq.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL243 Пихта Сицилия Рустикальная.jpg",
+   "sha256": "3b7c287708bfdc2d96423d70bb6a47f04706fdf528e365a0bf06e2884a3a802d",
+   "factory": "Эггер Гагарин",
+   "art": "EHL243",
+   "decor": "Пихта Сицилия Рустикальная",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl243-rustic-sicily-spruce/",
+   "image": "https://www.egger-russia.ru/upload/iblock/3f3/v95ww964se3hx9eisdtcfgrgy7999asq.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL247 Вуд Аура Натуральный.jpg",
+   "sha256": "22aeebbffb704fe115a7a5d482125b8e77091ab513ca193e6dd66f07a21add65",
+   "factory": "Эггер Гагарин",
+   "art": "EHL247",
+   "decor": "Вуд Аура Натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl247-natural-aura-wood/",
+   "image": "https://www.egger-russia.ru/upload/iblock/1b7/i1v2y9x1j0jtxtyagwgwim8fshzp61do.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EHL248 Вуд Аура Браун.jpg",
+   "sha256": "4763826872b6e86f943d04659ae58a137a5ce797fb0b31f980e9028a22cc2a93",
+   "factory": "Эггер Гагарин",
+   "art": "EHL248",
+   "decor": "Вуд Аура Браун",
+   "page": "https://www.egger-russia.ru/products/flooring/home-2026/2026-ehl248-brown-aura-wood/",
+   "image": "https://www.egger-russia.ru/upload/iblock/119/vghq3dpbekg7dtyr9626wswe80btbuz2.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL153 Дуб Азгил белый.jpg",
+   "sha256": "0c9f149636420b56d7d5aee3e3ff1c39d4cda8b69ca10ca0f097c9361b3efc6d",
+   "factory": "Эггер Гагарин",
+   "art": "EPL153",
+   "decor": "Дуб Азгил белый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl153-asgil-oak-white/",
+   "image": "https://www.egger-russia.ru/upload/iblock/af5/jg9uxscmcfu3tap0p1mpcgjnjtva5e6v.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL177 Дуб Сория белый.jpg",
+   "sha256": "00b029f06be303be139f36203080da9d58d112a650a7cdaf98a5369fea326c04",
+   "factory": "Эггер Гагарин",
+   "art": "EPL177",
+   "decor": "Дуб Сория белый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl177-white-soria-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/860/v08wbbrgsgw97hta7wsciylawvzlrvmo.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL178 Дуб Сория светло-серый.jpg",
+   "sha256": "6d43ef326581360ed131fc7afd7f6d3cc02c819fa28291f6badadb147e3890ef",
+   "factory": "Эггер Гагарин",
+   "art": "EPL178",
+   "decor": "Дуб Сория светло-серый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl178-light-grey-soria-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/55f/ge81ue0gbfo8kaizvqi6855pnk1v9o74.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL179 Дуб Сория натуральный.jpg",
+   "sha256": "d1de526d569374e796e8167331895062d28f3f0649ee7e7a82dab99bf0ff53fa",
+   "factory": "Эггер Гагарин",
+   "art": "EPL179",
+   "decor": "Дуб Сория натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl179-natural-soria-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/0d1/dokv3w9feg26tum5pfdn2abqj1wbryzb.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL180 Дуб Сория серый.jpg",
+   "sha256": "5ed3fba78bdbbcd17f7b5f78de42c256c7586709e2d7cc48525597600cebc3a0",
+   "factory": "Эггер Гагарин",
+   "art": "EPL180",
+   "decor": "Дуб Сория серый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl180-grey-soria-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/27a/gom69qyk4qpesvuvyvfei7dr5414v27l.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL181 Дуб Сория коричневый.jpg",
+   "sha256": "bf54a46ed8aaa0cf380130c027bf1fa1af33ae30b59deb1012aac8fdb2038451",
+   "factory": "Эггер Гагарин",
+   "art": "EPL181",
+   "decor": "Дуб Сория коричневый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl181-brown-soria-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/578/mcfccmwuq8ur4z4d795f9sjx8fuf895q.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL183 Дуб Шерман светлый.jpg",
+   "sha256": "0ec26e021a814be65760bd359b27b2250985d5f1e1ec8a70a3af33d29975b082",
+   "factory": "Эггер Гагарин",
+   "art": "EPL183",
+   "decor": "Дуб Шерман светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl183-light-sherman-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/ae6/0fzbhr73evnpcepfl7pkzmomq1y3enew.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL189 Дуб Мелба бежевый.jpg",
+   "sha256": "be0314aac815b8cc0d1c15e92266540d6e68f58f5a08d2469624fdbd327de579",
+   "factory": "Эггер Гагарин",
+   "art": "EPL189",
+   "decor": "Дуб Мелба бежевый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl189-beige-melba-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/38a/er3d2a86mfzkmlgppe7l04e3u845qrnp.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL191 Дуб Мелба коричневый.jpg",
+   "sha256": "25231bda534923eebc655a9f813342838d97d9137a133da169ad025dc0e08af4",
+   "factory": "Эггер Гагарин",
+   "art": "EPL191",
+   "decor": "Дуб Мелба коричневый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl191-brown-melba-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/13d/nmiaot7oxdsbixi364z9vufpqbzqpn0j.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL204 Дуб Шерман светло-коричневый.jpg",
+   "sha256": "6639670a8c698960b759dbbcd7fc090a904c0f80ccd0c8bdc2e278810d37792c",
+   "factory": "Эггер Гагарин",
+   "art": "EPL204",
+   "decor": "Дуб Шерман светло-коричневый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl204-light-brown-sherman-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/364/ll4i2fqsd9kn15cfgz9knypv5oj431a1.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL205 Дуб Шерман светло-серый.jpg",
+   "sha256": "0eb2deab7db8673cf6e8936556465e0b983abb543e088a0d3166c9d5d3c2c144",
+   "factory": "Эггер Гагарин",
+   "art": "EPL205",
+   "decor": "Дуб Шерман светло-серый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl205-light-grey-sherman-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/f89/dae0eteeiycjfcp4numdlw0g8bo8wrrd.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL210 Дуб Гирлевик бежевый.jpg",
+   "sha256": "f1cbffc386c9ab82e9ba8281b55b92bb3e1df0f9497d1efd0632e04343d36183",
+   "factory": "Эггер Гагарин",
+   "art": "EPL210",
+   "decor": "Дуб Гирлевик бежевый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl210-oak-garlevik-beige/",
+   "image": "https://www.egger-russia.ru/upload/iblock/ad5/rh0ss5truck5n44z0jm6mvewighhbrq6.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL212 Дуб Вуд-фьорд белый.jpg",
+   "sha256": "56d7dc3df2246dbee8e6c168b81efd8a54014e465cddee9933901f3d9c280f35",
+   "factory": "Эггер Гагарин",
+   "art": "EPL212",
+   "decor": "Дуб Вуд-фьорд белый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl212-oak-wood-fjord-white/",
+   "image": "https://www.egger-russia.ru/upload/iblock/2df/pk0y7juktekaz46k7xt7ikxvk2wngttc.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL236 Дуб Гарден натуральный.jpg",
+   "sha256": "3f256d195fe7a96bf25d4b9a501d05d8aa0b32d8e87f600dc38f79e692277ef7",
+   "factory": "Эггер Гагарин",
+   "art": "EPL236",
+   "decor": "Дуб Гарден натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl236-garden-oak-natural/",
+   "image": "https://www.egger-russia.ru/upload/iblock/38f/eimizbsj9naqq9f45ieo36srslfetwe6.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL237 Дуб Гарден светлый.jpg",
+   "sha256": "6fe93145fb88a1b1e3d196e1b7e6f3dbcc1be34c6915b42513b4aee27a98aaee",
+   "factory": "Эггер Гагарин",
+   "art": "EPL237",
+   "decor": "Дуб Гарден светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl237-garden-oak-light/",
+   "image": "https://www.egger-russia.ru/upload/iblock/022/dh1vrfw6tvv3cggzik8xfc5rke535rjv.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL245 Мрамор Леванто белый.jpg",
+   "sha256": "cf0595719ab0235261ec6d31be749761415fffa833a457993d70fade2562e774",
+   "factory": "Эггер Гагарин",
+   "art": "EPL245",
+   "decor": "Мрамор Леванто белый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl245-white-levanto-marble/",
+   "image": "https://www.egger-russia.ru/upload/iblock/240/cmspltg6y0n27yqu47noux8lgb1sw2iz.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL254 Клен Киото светлый.jpg",
+   "sha256": "e94869f8e967b243115fe36417ea9a359f21161844c8b1482fad69540b6fb237",
+   "factory": "Эггер Гагарин",
+   "art": "EPL254",
+   "decor": "Клен Киото светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl254-light-kyoto-maple/",
+   "image": "https://www.egger-russia.ru/upload/iblock/52b/nqfj4jpq4wpu34a3jvtm5dyvsy1epnc4.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL255 Клен Киото Натуральный.jpg",
+   "sha256": "7abf7b48d4bdd9a5e8bad0c73ac540f4701822d05df5c06f59ab03e625e4c656",
+   "factory": "Эггер Гагарин",
+   "art": "EPL255",
+   "decor": "Клен Киото Натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl255-natural-kyoto-maple/",
+   "image": "https://www.egger-russia.ru/upload/iblock/1de/tj5jybgc7n3wnub4p7w4gq968ihd9qqh.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL256 Клен Киото Песочный.jpg",
+   "sha256": "c67f035158c60600d298967c7a4c3f7e5ad484c19af07b65bc95cd534c4dae6d",
+   "factory": "Эггер Гагарин",
+   "art": "EPL256",
+   "decor": "Клен Киото Песочный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/20026-epl256-sand-kyoto-maple/",
+   "image": "https://www.egger-russia.ru/upload/iblock/5ca/hhfwrb8u4s0p7es1j5f6wnxa0tov6sbf.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL257 Клен Киото Браун.jpg",
+   "sha256": "2f57e4284a65c1bbb936dd853902038c5d967bbbcd7d73d6fd0e932abd97b09b",
+   "factory": "Эггер Гагарин",
+   "art": "EPL257",
+   "decor": "Клен Киото Браун",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl257-brown-kyoto-maple/",
+   "image": "https://www.egger-russia.ru/upload/iblock/b1c/s8i7sfwwslnf4eoathdr0ht271ytvsze.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL258 Клен Киото Серый.jpg",
+   "sha256": "266c3f4abdcb07dd16fb7251817f42529d9faf3cd089fbfe91a6a26d6b071a64",
+   "factory": "Эггер Гагарин",
+   "art": "EPL258",
+   "decor": "Клен Киото Серый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl258-grey-kyoto-maple/",
+   "image": "https://www.egger-russia.ru/upload/iblock/543/n7ob8fuzja9bn1cu3df0mz2v50h9jq83.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL259 Оливия бежевая.jpg",
+   "sha256": "c6c83afe16d5465ffd300b05e2a8540260436fae7522031d0a6a9da8953cef3f",
+   "factory": "Эггер Гагарин",
+   "art": "EPL259",
+   "decor": "Оливия бежевая",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl259-beige-olivia/",
+   "image": "https://www.egger-russia.ru/upload/iblock/0d0/mhzvi7ah9v60cqc7f435num84odlk92k.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL260 Оливия дымчатая.jpg",
+   "sha256": "4e392eecfecf2c1b1ae29d6aee8e90f03de9be714df6d276bb0877cce35876c4",
+   "factory": "Эггер Гагарин",
+   "art": "EPL260",
+   "decor": "Оливия дымчатая",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl260-smoky-olivia/",
+   "image": "https://www.egger-russia.ru/upload/iblock/47d/12ak3ykenvmgkqvd19t9mkgm18ap8y6b.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL261 Вяз Никко Дымчатый.jpg",
+   "sha256": "e978da59ca3471055e366c846cfc1210509bf5700f0bc16ea0093063c6c2770f",
+   "factory": "Эггер Гагарин",
+   "art": "EPL261",
+   "decor": "Вяз Никко Дымчатый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl261-smoky-nikko-elm/",
+   "image": "https://www.egger-russia.ru/upload/iblock/29a/r6dapucerwoiee71cft9fe6p2qfmh05v.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL262 Вяз Никко Бежевый.jpg",
+   "sha256": "c0a5003dd8469f8cf412fb998d84d3ef67b7d5f19f8dab66b73f27d1b0268191",
+   "factory": "Эггер Гагарин",
+   "art": "EPL262",
+   "decor": "Вяз Никко Бежевый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl262-beige-nikko-elm/",
+   "image": "https://www.egger-russia.ru/upload/iblock/7ce/02hxfxh4zif9wyp3ghqnukh96a6944a4.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL263 Вяз Никко Натуральный.jpg",
+   "sha256": "121c1763f880f1ba56e0af1a7830e8a1e71b090d95ab48211d33d9a0d2479657",
+   "factory": "Эггер Гагарин",
+   "art": "EPL263",
+   "decor": "Вяз Никко Натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl263-natural-nikko-elm/",
+   "image": "https://www.egger-russia.ru/upload/iblock/c52/lf5ya60shq9x96u8qkpd1u8hzvybajo5.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL264 Вяз Никко Браун.jpg",
+   "sha256": "a9dadf41c42ded2cea108f13bda5385d5755a6dd1652de19d9866b092b7d7e35",
+   "factory": "Эггер Гагарин",
+   "art": "EPL264",
+   "decor": "Вяз Никко Браун",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl264-brown-nikko-elm/",
+   "image": "https://www.egger-russia.ru/upload/iblock/a62/schdfa6q9zd925jwkxtcwrg7swbq4rhh.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
    "file": "photos/Эггер Гагарин/EPL265 Дуб Уэно Айвори.jpg",
-   "sha256": "f019737dc5a81f022d126e763fbe6cc1169c65571d1d17cdcbdb2548aecea1e5",
+   "sha256": "ca918f2f379b747919164295ad5e68415fefd5362a4db210ace1e39557c4ec01",
    "factory": "Эггер Гагарин",
    "art": "EPL265",
    "decor": "Дуб Уэно Айвори",
    "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl265-ivory%C2%A0-ueno-oak/",
-   "image": "https://www.egger-russia.ru/upload/iblock/6ff/berqnk41t9x4q2c9p7gx7m7d354yk3sl.jpg",
+   "image": "https://www.egger-russia.ru/upload/iblock/bc2/g1fhn3gx12ilqw2o5o7lsitj463uammt.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL266 Дуб Уэно Карамельный.jpg",
+   "sha256": "fe4a9578e2859668f4d960ebe961d139ef76b4ef9f33c506d9b303d0c3b76678",
+   "factory": "Эггер Гагарин",
+   "art": "EPL266",
+   "decor": "Дуб Уэно Карамельный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl266-caramel%C2%A0-ueno-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/663/h2jfrsql5rjg8hxeqrhtlpvdx4h8cka0.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL267 Дуб Уэно Нюд.jpg",
+   "sha256": "fcf74eb1093db30897d3941c6487aea40b1b9fff1d6444c6bdbc5a092f79a5c5",
+   "factory": "Эггер Гагарин",
+   "art": "EPL267",
+   "decor": "Дуб Уэно Нюд",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl267-nude%C2%A0-uenooak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/bf0/4x2hwb2qg9ziyj4hyln277u35leadjxr.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL268 Дуб Вельвет Песочный.jpg",
+   "sha256": "6a491f8acfc57008d0d922197cf4e463531e61406656e9d62c5205a0fb9e3514",
+   "factory": "Эггер Гагарин",
+   "art": "EPL268",
+   "decor": "Дуб Вельвет Песочный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl268-sand-velvet-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/ba5/y20kiy5azpu0wzt66bc51ss6g1lwkd2n.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL270 Дуб Поллино Натуральный.jpg",
+   "sha256": "bff31998a1026fd1c24f65b5acb017c9b74cf766973ff3f777d4694a4e563756",
+   "factory": "Эггер Гагарин",
+   "art": "EPL270",
+   "decor": "Дуб Поллино Натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl270-natural-pollino-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/94e/kzs8uo7nhhlbm0g9smr0qlfng20lbudt.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL271 Дуб Монте Медовый.jpg",
+   "sha256": "1a3242aaa451879ec59a431a6c8bcb2add212b12004efb16995d2efc3c98cae6",
+   "factory": "Эггер Гагарин",
+   "art": "EPL271",
+   "decor": "Дуб Монте Медовый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl271-honey-monte-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/caf/jxrngu9i0s43rylednl6h27qhi6bbsci.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL272 Дуб Монте Браун.jpg",
+   "sha256": "8ad3cf20cd029a20bd444d19a26a60bb04f9f77765aeea6a5a9d95a1720a8e61",
+   "factory": "Эггер Гагарин",
+   "art": "EPL272",
+   "decor": "Дуб Монте Браун",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl272-brown-monte-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/b64/3b2nyz41znwottlxcmsmwbw7bfh731nh.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL273 Орех Тортона Браун.jpg",
+   "sha256": "ab72ec53e64c4dd5126be8c1a271a5520a1aab71446fc21bcd613a34560de456",
+   "factory": "Эггер Гагарин",
+   "art": "EPL273",
+   "decor": "Орех Тортона Браун",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl273-brown-tortona-walnut/",
+   "image": "https://www.egger-russia.ru/upload/iblock/6df/fezq5ohg91nktdd4q6bs6q8kjn4cefu8.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL275 Дуб Жоржина Белый.jpg",
+   "sha256": "a5a195d6684ccb153828004f4344abdafa153ea57afdb77902fc4eb754380a59",
+   "factory": "Эггер Гагарин",
+   "art": "EPL275",
+   "decor": "Дуб Жоржина Белый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl275-white-giorgina-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/499/qxe5hmziyalzqigm7nlhttxthykf4rmy.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL277 Дуб Балтимор Белый.jpg",
+   "sha256": "524f9000ea5a9a66e62f57e78d3f0f91476073c049b47016d7bba2e8cc6477ca",
+   "factory": "Эггер Гагарин",
+   "art": "EPL277",
+   "decor": "Дуб Балтимор Белый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl277-white-baltimor-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/1cd/muxu4pdngc16k4yp34bfgxico63jm50f.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL278 Дуб Балтимор Песочный.jpg",
+   "sha256": "e82586ec0422edd7c93ad251b7a1c2ebc0c568bf74b39a68a4ffef890bbe9ef2",
+   "factory": "Эггер Гагарин",
+   "art": "EPL278",
+   "decor": "Дуб Балтимор Песочный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl278-sand-baltimor-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/eba/suggoquz45xxf7jknyi7ejl1k034t0bt.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL279 Дуб Балтимор Браун.jpg",
+   "sha256": "0ba78a12a1944fe2dfaeabcb264835815c5c2850d7fce596c26f1fd39ba06c7e",
+   "factory": "Эггер Гагарин",
+   "art": "EPL279",
+   "decor": "Дуб Балтимор Браун",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl279-brown-baltimor-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/f4b/7wew0dhlcrksx1zmnxyxmxi6ab87kf9t.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL280 Орех Тортона Светлый.jpg",
+   "sha256": "449fb34b7d1260e3a081762e2900cdfeebcd54fc43b97fa681a060a5bfddc720",
+   "factory": "Эггер Гагарин",
+   "art": "EPL280",
+   "decor": "Орех Тортона Светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl280-light-tortona-walnut/",
+   "image": "https://www.egger-russia.ru/upload/iblock/3ee/a23kqs8a6kywili57d0gbzxp0496ewee.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL281 Вяз Светлый.jpg",
+   "sha256": "64513f3c52fd9276648d3f42e67abb2a69cf2bd86bd817aa8287ee5f04d34f6b",
+   "factory": "Эггер Гагарин",
+   "art": "EPL281",
+   "decor": "Вяз Светлый",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl281-light-elm/",
+   "image": "https://www.egger-russia.ru/upload/iblock/30c/5lwt8mqoj03fdhmspgg6ij7nnffm8bgd.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL282 Дуб Луара Капучино.jpg",
+   "sha256": "e7bdf2f0b6d4b2ff50ebbf47c05a436aff281fa954d260f364a52c5266879aba",
+   "factory": "Эггер Гагарин",
+   "art": "EPL282",
+   "decor": "Дуб Луара Капучино",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl282-cappuccino-loire-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/2c1/s1bk2rbu7p73uvm2v3nq7jmgyuq7r4x0.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL284 Дуб Тронсэ Песочный.jpg",
+   "sha256": "64f91d29215ad6589975f05a6ae1370131baa7a44c7979a75c4bfbfd71ba8197",
+   "factory": "Эггер Гагарин",
+   "art": "EPL284",
+   "decor": "Дуб Тронсэ Песочный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl284-sand-troncais-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/99a/6wfq3t25eomqs90rtmc3k4g108l0dwn3.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL285 Дуб Тронсэ Натуральный.jpg",
+   "sha256": "7d123c6c04ecac5ffb6aa16403ff5fa759c6a9455342af48c22a3025b6591870",
+   "factory": "Эггер Гагарин",
+   "art": "EPL285",
+   "decor": "Дуб Тронсэ Натуральный",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl285-natural-troncais-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/f57/epasogwjveu5n2z8wgdw6u5v7djx7p48.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL286 Дуб Тронсэ Браун.jpg",
+   "sha256": "1e2a677668913b369dc52cfcc9ccfc651b525b3690f2ae68371cccf7e7b5c4b0",
+   "factory": "Эггер Гагарин",
+   "art": "EPL286",
+   "decor": "Дуб Тронсэ Браун",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl286-brown-troncais-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/a20/w0d3eoqquor4nx7ftluz7a0ec24eneo0.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL288 Дуб Луара Нюд.jpg",
+   "sha256": "d6a80332284c41de54eb8df33bad489fe40925bdddf4a488acc86ec7d72e4d7d",
+   "factory": "Эггер Гагарин",
+   "art": "EPL288",
+   "decor": "Дуб Луара Нюд",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl288-nude-loire-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/a41/580l2hobiz3a072a8tc7wyvvidr0038o.jpg",
    "downloaded": "12.12.2026"
   }
  ]
