@@ -29,6 +29,8 @@ window.BRANDS = {
     extraTop: 'Технология', extraBottom: 'O.R.C.A.', extraValue: 'O.R. C.A.', extraGreen: false, extraSource: '',
     bevelYes: 'Фаска V4|с 4-х сторон', bevelNo: 'Без Фаски',
   },
+  // Логотип card/logo-ultrafloor.png не подключён: на ultradecor.com (сайт бренда) его нет, источник не найден.
+  // Kronospan и Ultrafloor — одно (владелец, 12.12.2026): когда будет источник, подключить и для двух «Кроношпан».
   'Ultrafloor': { name: 'ULTRAFLOOR', title: '{art} {decor}' },
   'Свисс Кроно': {
     // Файл прислал владелец 12.12.2026, совпадает с логотипом в шапке swisskrono.ru (сверено по снимку сайта).
@@ -41,7 +43,12 @@ window.BRANDS = {
     // Файл прислал владелец 12.12.2026, совпадает с логотипом в шапке agt.com.tr (сверено по снимку сайта).
     logo: 'logo-agt.png', logoSource: 'https://www.agt.com.tr/', name: 'AGT', title: '{art} {decor}',
   },
-  'Кронотекс': { name: 'KRONOTEX', title: '{art} {decor}' },
+  'Кронотекс': {
+    // Файл прислал владелец 12.12.2026, совпадает с логотипом в шапке kronotex.ru (сверено по снимку сайта).
+    logo: 'logo-kronotex.png', logoSource: 'https://www.kronotex.ru/', name: 'KRONOTEX', title: '{art} {decor}',
+  },
+  // Логотип card/logo-kronopol.png не подключён: kronopol-russia.ru — магазин, а файл KronoPol_Logo_RGB
+  // на swisskrono.com/pl-en/products/flooring/ сверить не удалось (сайт не отдаёт картинку).
   'Кронопол': { name: 'KRONOPOL', title: '{art} {decor}' },
   'Бамонт': {
     // Логотип не подключён: в файле владельца подпись «Завод ламинированных полов», а на jossbeaumont.ru
