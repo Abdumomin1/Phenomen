@@ -57,7 +57,7 @@ data/COLLECTIONS.md    то же таблицей для людей
 data/sites.json   официальные сайты заводов — единственные адреса, откуда берём фото
 photos/           фото с сайтов заводов + manifest.json (реестр)
 tools/add_photo.py  записать фото с сайта завода в реестр
-tests/            node --test tests/ ; python -m pytest tests/
+tests/            node --test tests/match.test.js ; python -m pytest tests/
 card/cardgen.js   отрисовка карточки (общая с сайтом shop.maff.uz, public/card/cardgen.js)
 card/*            шрифт Lato, логотип Эггер, значки и плашка «Сделано в России» из шаблона владельца
 vendor/jszip.min.js  сборка ZIP (JSZip 3.10.1), лежит здесь, чтобы не зависеть от CDN

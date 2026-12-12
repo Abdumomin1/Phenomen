@@ -35,5 +35,5 @@
 логотипа на странице убрана. `card/logo-egger.png` — источник неизвестен, сейчас не рисуется.
 
 ## Проверка
-- `node --test tests/` — разбор таблицы и поиск товара.
+- `node --test tests/match.test.js` — разбор таблицы и поиск товара.
 - `python -m pytest tests/` — проверки `tools/add_photo.py` (нужен Pillow).
