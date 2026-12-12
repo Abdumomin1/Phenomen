@@ -1,0 +1,24 @@
+{
+ "photos": [
+  {
+   "file": "photos/Бамонт/Бисмарк.jpg",
+   "sha256": "28617df6b27a0c8ad343a0845f6cf2121cadfaacb84e0bfcaadf6527b61f3966",
+   "factory": "Бамонт",
+   "art": "",
+   "decor": "Бисмарк",
+   "page": "https://jossbeaumont.ru/catalog/kollektsiya_gusto/bismark/",
+   "image": "https://jossbeaumont.ru/upload/iblock/2d6/ixke3vncgihstzppoj7nngru3h8njp7v.jpg",
+   "downloaded": "12.12.2026"
+  },
+  {
+   "file": "photos/Эггер Гагарин/EPL265 Дуб Уэно Айвори.jpg",
+   "sha256": "f019737dc5a81f022d126e763fbe6cc1169c65571d1d17cdcbdb2548aecea1e5",
+   "factory": "Эггер Гагарин",
+   "art": "EPL265",
+   "decor": "Дуб Уэно Айвори",
+   "page": "https://www.egger-russia.ru/products/flooring/pro-2026/2026-epl265-ivory%C2%A0-ueno-oak/",
+   "image": "https://www.egger-russia.ru/upload/iblock/6ff/berqnk41t9x4q2c9p7gx7m7d354yk3sl.jpg",
+   "downloaded": "12.12.2026"
+  }
+ ]
+}

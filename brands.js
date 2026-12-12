@@ -1,44 +1,44 @@
 /**
- * Настройки заводов для карточки: плашка, «Сделано в России», замок, влагостойкость, 4-й значок.
- * Толщина, класс и фаска здесь НЕ задаются — они берутся из таблицы «Каталог» по каждому товару.
+ * Оформление карточки по заводам: логотип, название на плашке, шаблон заголовка, подписи фаски,
+ * 4-й значок.
  *
- * Пустое поле = значка на карточке нет. Ничего не выдумываем: заполняем только то, что
- * подтверждено на сайте завода или на готовых карточках владельца.
- * Поменять можно прямо на странице (блок «Настройки заводов»), а потом прислать JSON, чтобы
- * зашить сюда для всех.
+ * Характеристик здесь НЕТ. Толщина, класс и фаска берутся из таблицы «Каталог» по каждому товару.
+ * AC, замок, влагостойкость и «Сделано в России» берутся из data/collections.json по коллекции,
+ * с сайта завода, и там же записан источник. Раньше замок и влагостойкость стояли здесь на весь завод.
+ * Это было неверно: у Эггера «Влагостойкий» попадал и на Classic, и на Home 8/32, где завод
+ * влагостойкость не заявляет.
+ *
+ * 4-й значок (extraValue) рисуется, только если заполнен extraSource: ссылка на сайт завода или паспорт.
  *
  * title: шаблон заголовка. {art} — артикул, {decor} — декор, {th} — толщина, {coll} — коллекция.
  */
 window.BRANDS = {
   'Эггер Гагарин': {
-    logo: 'logo-egger.png', name: 'ЭГГЕР', madeInRussia: true,
-    title: '{art} {decor}',
-    extraTop: 'Класс Эко', extraBottom: 'Безопасности', extraValue: 'E1', extraGreen: true,
-    water: 'Влагостойкий', lock: 'CLIC it',
+    logo: 'logo-egger.png', name: 'ЭГГЕР', title: '{art} {decor}',
+    // E1 был взят с готовых карточек, не с сайта завода. Вернуть, когда будет источник.
+    extraTop: 'Класс Эко', extraBottom: 'Безопасности', extraValue: 'E1', extraGreen: true, extraSource: '',
     bevelYes: 'С фаской', bevelNo: 'Без Фаски',
   },
   'Ultrablack': {
-    logo: '', name: 'ULTRABLACK', madeInRussia: true,
-    title: 'Ultrablack {th}мм {decor}',
-    extraTop: 'Технология', extraBottom: 'O.R.C.A.', extraValue: 'O.R. C.A.', extraGreen: false,
-    water: 'Водостойкий', lock: 'TwinClick',
+    logo: '', name: 'ULTRABLACK', title: 'Ultrablack {th}мм {decor}',
+    // O.R.C.A. был взят с готовых карточек, не с сайта завода.
+    extraTop: 'Технология', extraBottom: 'O.R.C.A.', extraValue: 'O.R. C.A.', extraGreen: false, extraSource: '',
     bevelYes: 'Фаска V4|с 4-х сторон', bevelNo: 'Без Фаски',
   },
-  // Сайт ultradecor.com: «Integrated Aqua Stop System». Замок на сайте не назван.
-  'Ultrafloor': { name: 'ULTRAFLOOR', madeInRussia: false, title: '{art} {decor}', water: 'Aqua Stop', lock: '' },
-  // swisskrono.ru: толщина/класс/фаска V4 по коллекциям есть, замок и влагостойкость не названы.
-  'Свисс Кроно': { name: 'SWISS KRONO', madeInRussia: true, title: '{art} {decor}', water: '', lock: '', bevelYes: 'Фаска V4|с 4-х сторон' },
-  'Кроношпан Егорьевск': { name: 'KRONOSPAN', madeInRussia: true, title: '{art} {decor}', water: '', lock: '' },
-  'Кроношпан Сморгонь': { name: 'KRONOSPAN', madeInRussia: false, title: '{art} {decor}', water: '', lock: '' },
-  'AGT': { name: 'AGT', madeInRussia: false, title: '{art} {decor}', water: '', lock: '' },
-  'Кронотекс': { name: 'KRONOTEX', madeInRussia: false, title: '{art} {decor}', water: '', lock: '' },
-  'Кронопол': { name: 'KRONOPOL', madeInRussia: false, title: '{art} {decor}', water: '', lock: '' },
-  // jossbeaumont.ru: замок JCLICK, фаска 4V, эко-класс E0, пожаробезопасность KM2 (см. SOURCES.md).
+  'Ultrafloor': { name: 'ULTRAFLOOR', title: '{art} {decor}' },
+  'Свисс Кроно': { name: 'SWISS KRONO', title: '{art} {decor}', bevelYes: 'Фаска V4|с 4-х сторон' },
+  'Кроношпан Егорьевск': { name: 'KRONOSPAN', title: '{art} {decor}' },
+  'Кроношпан Сморгонь': { name: 'KRONOSPAN', title: '{art} {decor}' },
+  'AGT': { name: 'AGT', title: '{art} {decor}' },
+  'Кронотекс': { name: 'KRONOTEX', title: '{art} {decor}' },
+  'Кронопол': { name: 'KRONOPOL', title: '{art} {decor}' },
   'Бамонт': {
-    name: 'JOSS BEAUMONT', madeInRussia: false, title: '{coll} {decor}',
-    extraTop: 'Класс Эко', extraBottom: 'Безопасности', extraValue: 'E0', extraGreen: true,
-    water: '', lock: 'JCLICK', bevelYes: 'Фаска 4V|с 4-х сторон',
+    name: 'JOSS BEAUMONT', title: '{coll} {decor}',
+    // E0 есть на jossbeaumont.ru, но сайт описывает новую партию (34 класс). Партии Maff старше (33 класс),
+    // поэтому E0 для них не подтверждён. Решение владельца 12.12.2026.
+    extraTop: 'Класс Эко', extraBottom: 'Безопасности', extraValue: 'E0', extraGreen: true, extraSource: '',
+    bevelYes: 'Фаска 4V|с 4-х сторон',
   },
-  'Melodia': { name: 'MELODIA', madeInRussia: false, title: '{art} {decor}', water: '', lock: '' },
-  'Caravan': { name: 'CARAVAN', madeInRussia: false, title: '{art} {decor}', water: '', lock: '' },
+  'Melodia': { name: 'MELODIA', title: '{art} {decor}' },
+  'Caravan': { name: 'CARAVAN', title: '{art} {decor}' },
 };

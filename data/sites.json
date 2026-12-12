@@ -1,0 +1,12 @@
+{
+ "about": "Официальные сайты заводов. tools/add_photo.py берёт фото только с этих адресов. Добавлять сайт — только официальный сайт производителя, не дилера и не маркетплейса.",
+ "sites": {
+  "Эггер Гагарин": ["www.egger-russia.ru", "egger-russia.ru"],
+  "Свисс Кроно": ["swisskrono.ru", "www.swisskrono.ru", "www.swisskrono.com"],
+  "Ultrafloor": ["ultradecor.com", "www.ultradecor.com"],
+  "AGT": ["www.agt.com.tr", "agt.com.tr"],
+  "Бамонт": ["jossbeaumont.ru", "www.jossbeaumont.ru"],
+  "Кронопол": ["kronopol-russia.ru", "www.swisskrono.com"],
+  "Кронотекс": ["www.kronotex.ru", "kronotex.ru", "www.swisskrono.com"]
+ }
+}

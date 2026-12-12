@@ -53,15 +53,25 @@
 </header>
 <main>
   <section>
-    <h2>1. Фото декора</h2>
-    <div class="drop" id="drop">
-      <b>Перетащите сюда фото</b> или нажмите, чтобы выбрать<br>
-      <span class="mut">В имени файла — артикул: «EPL240.jpg», «50767 Дуб Лембрук.webp», «K476 Ultrafloor.png».
-        Без артикула ищу по названию декора. Можно сразу много файлов.</span>
+    <h2>1. Фото декора — только с сайта завода</h2>
+    <p><b>Правило:</b> карточку можно сделать только из фото, скачанного с официального сайта завода и записанного
+      в реестр <code>photos/manifest.json</code>. Для каждого фото там записаны завод, артикул, страница завода и дата.
+      Товар определяется по реестру, а не по имени файла, поэтому перепутанное имя файла не даст чужой декор.
+      Фото не из реестра генератор не берёт.</p>
+    <div class="row">
+      <input type="text" id="regFilter" placeholder="артикул или декор, пусто — все" style="max-width:320px">
+      <button class="pri" id="fromReg" type="button">Взять фото из реестра</button>
+      <span class="mut" id="regInfo"></span>
+    </div>
+    <div class="drop" id="drop" style="margin-top:12px">
+      <b>Или перетащите сюда фото из реестра</b> (файлы из папки <code>photos/</code>)<br>
+      <span class="mut">Фото проверяется по отпечатку (SHA-256). Если файл не из реестра или изменён, карточки не будет.</span>
       <input type="file" id="files" accept="image/*" multiple hidden>
     </div>
-    <p class="mut">Завод, коллекцию, толщину, класс и фаску беру из таблицы «Каталог» (листы «Ламинат» и «SPC»).
-      Замок и влагостойкость — из настроек завода внизу. Готовый файл называется как номенклатура в 1С — его можно сразу класть в папку «Каталог» на Диске, бот подхватит.</p>
+    <p class="mut">Толщину, класс и фаску беру из таблицы «Каталог» (листы «Ламинат» и «SPC»). AC, замок, влагостойкость
+      и «Сделано в России» — из <code>data/collections.json</code> (с сайта завода, источник по каждой коллекции —
+      <a href="data/COLLECTIONS.md">COLLECTIONS.md</a>). Чего нет в источнике — того значка нет.
+      Готовый файл называется как номенклатура в 1С — его можно сразу класть в папку «Каталог» на Диске, бот подхватит.</p>
     <div class="row">
       <label class="chk"><input type="radio" name="mode" value="card" checked> карточка с рамкой и значками</label>
       <label class="chk"><input type="radio" name="mode" value="clean"> только переименовать фото (без рамки)</label>
@@ -81,7 +91,8 @@
 
   <section>
     <h2>Настройки заводов</h2>
-    <p class="mut">Пустое поле — значка нет. Меняется только у вас в браузере; кнопка ниже копирует настройки, чтобы зашить их в генератор для всех.</p>
+    <p class="mut">Только оформление: логотип, заголовок, подписи. Характеристик (замок, влагостойкость, страна) здесь нет —
+      они берутся из справочника коллекций с источником. Меняется только у вас в браузере; кнопка ниже копирует настройки, чтобы зашить их в генератор для всех.</p>
     <div id="brands"></div>
     <div class="row" style="margin-top:10px">
       <button id="copyBrands" type="button">Скопировать настройки</button>
@@ -103,7 +114,8 @@
   var SHEETS = ['Ламинат', 'SPC'];
   var EXEC = 'https://script.google.com/macros/s/AKfycbzFkHZcid1-j9DrkHGHhFavFPMJdylnpDAEsXLmdbY2Yde8Egz-no90c3uivVjiP1yiLg/exec';
 
-  var PRODUCTS = [], ITEMS = [];   // ITEMS: {file, img, note, list:[{p, on, canvas}]}
+  var PRODUCTS = [], ITEMS = [];   // ITEMS: {file, img, reg, note, warn, list:[{p, on, canvas}]}
+  var COLLS = [], REG = [], REG_BY_HASH = {};   // справочник коллекций и реестр фото с сайтов заводов
   var $ = function (id) { return document.getElementById(id); };
 
   function toast(msg) {
@@ -158,11 +170,47 @@
     });
   };
 
+  // ───────── справочник коллекций и реестр фото (лежат рядом со страницей) ─────────
+  function loadLocal() {
+    return Promise.all([
+      fetch('data/collections.json?t=' + Date.now()).then(function (r) { return r.json(); })
+        .then(function (j) { COLLS = j.collections || []; }, function () { toast('Не загрузился data/collections.json — значков AC, замка, воды не будет'); }),
+      fetch('photos/manifest.json?t=' + Date.now()).then(function (r) { return r.json(); })
+        .then(function (j) {
+          REG = j.photos || []; REG_BY_HASH = {};
+          REG.forEach(function (e) { REG_BY_HASH[e.sha256] = e; });
+        }, function () { REG = []; }),
+    ]).then(function () { $('regInfo').textContent = 'В реестре фото: ' + REG.length; });
+  }
+  function sha256(buf) {
+    return crypto.subtle.digest('SHA-256', buf).then(function (h) {
+      return [].map.call(new Uint8Array(h), function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
+    });
+  }
+  $('fromReg').onclick = function () {
+    var q = Match.decorKey($('regFilter').value), have = {};
+    ITEMS.forEach(function (it) { if (it.reg) have[it.reg.sha256] = 1; });
+    var pick = REG.filter(function (e) {
+      return !have[e.sha256] && (!q || Match.decorKey(e.art + ' ' + e.decor + ' ' + e.factory).indexOf(q) >= 0);
+    });
+    if (!pick.length) { toast('В реестре нет таких фото'); return; }
+    CardGen.init().then(function () {
+      return Promise.all(pick.map(function (e) {
+        return fetch(e.file).then(function (r) { return r.arrayBuffer(); }).then(function (buf) {
+          return sha256(buf).then(function (h) {
+            if (h !== e.sha256) { toast('Файл ' + e.file + ' изменён после записи в реестр — пропускаю'); return; }
+            return loadImg(new Blob([buf])).then(function (im) { if (im) ITEMS.push({ file: e.file, img: im, reg: e }); });
+          });
+        }, function () { toast('Не открылся ' + e.file); });
+      }));
+    }).then(rematch);
+  };
+
   // ───────── настройки заводов ─────────
   var FIELDS = [
     ['name', 'Название на плашке (если нет логотипа)'], ['title', 'Заголовок: {art} {decor} {th} {coll}'],
-    ['lock', 'Замок'], ['water', 'Влагостойкость'],
     ['extraTop', '4-й значок: подпись сверху'], ['extraBottom', '4-й значок: подпись снизу'], ['extraValue', '4-й значок: текст внутри'],
+    ['extraSource', '4-й значок: источник (ссылка на сайт завода) — без него значка нет'],
     ['bevelYes', 'Подпись «с фаской»'], ['bevelNo', 'Подпись «без фаски»'],
   ];
   var BR = JSON.parse(JSON.stringify(window.BRANDS));
@@ -185,14 +233,11 @@
     Object.keys(BR).forEach(function (k) { used[k] = 1; });
     $('brands').innerHTML = Object.keys(used).filter(Boolean).sort().map(function (f) {
       var b = BR[f] || {};
-      var miss = ['lock', 'water'].filter(function (k) { return !b[k]; }).length;
-      return '<details class="brand" data-f="' + esc(f) + '"><summary>' + esc(f) +
-        (miss ? ' <span class="tag warn">не заполнено: ' + miss + '</span>' : ' <span class="tag ok">готово</span>') + '</summary>' +
+      return '<details class="brand" data-f="' + esc(f) + '"><summary>' + esc(f) + '</summary>' +
         '<div class="form">' + FIELDS.map(function (x) {
           return '<div><label>' + esc(x[1]) + '</label><input type="text" data-k="' + x[0] + '" value="' + esc(b[x[0]] || '') + '"></div>';
         }).join('') +
         '<div><label>Логотип (PNG)</label><input type="file" accept="image/png,image/webp,image/jpeg" data-logo="1"></div></div>' +
-        '<label class="chk"><input type="checkbox" data-k="madeInRussia"' + (b.madeInRussia ? ' checked' : '') + '> «Сделано в России»</label>' +
         '<label class="chk"><input type="checkbox" data-k="extraGreen"' + (b.extraGreen ? ' checked' : '') + '> 4-й значок зелёным</label>' +
         '</details>';
     }).join('');
@@ -242,19 +287,32 @@
     if (!files.length) return;
     CardGen.init().then(function () {
       return Promise.all(files.map(function (f) {
-        return loadImg(f).then(function (im) {
-          if (!im) { toast('Не открылся файл ' + f.name); return; }
-          ITEMS.push({ file: f.name, img: im });
+        return f.arrayBuffer().then(sha256).then(function (h) {
+          var reg = REG_BY_HASH[h];
+          if (!reg) { ITEMS.push({ file: f.name, img: null, reg: null }); return; }
+          return loadImg(f).then(function (im) {
+            if (!im) { toast('Не открылся файл ' + f.name); return; }
+            ITEMS.push({ file: f.name, img: im, reg: reg });
+          });
         });
       }));
     }).then(rematch);
   }
   function rematch() {
     ITEMS.forEach(function (it) {
+      if (!it.reg) {
+        it.list = []; it.warn = '';
+        it.note = 'фото нет в реестре фото с сайтов заводов — карточку не делаю. Скачайте фото с сайта завода через tools/add_photo.py';
+        return;
+      }
       var keep = {};
       (it.list || []).forEach(function (x) { keep[x.p.nom] = x.on; });
-      var r = Match.match(it.file, PRODUCTS);
-      it.note = r.note;
+      var r = Match.matchRegistered(it.reg, PRODUCTS);
+      // имя файла спорит с реестром — сказать: так ловится перепутанный файл
+      var byName = Match.match(it.file, PRODUCTS).list.map(function (x) { return x.p.key; });
+      var clash = byName.length && byName.indexOf(Match.up(it.reg.art).replace(/[^0-9A-Z]/g, '')) < 0;
+      it.note = (clash ? 'имя файла указывает на другой артикул, а по реестру это ' + it.reg.art + ' — карточка по реестру. ' : '') + (r.note || '');
+      it.warn = r.warn || '';
       it.list = r.list.map(function (x) { return { p: x.p, on: x.p.nom in keep ? keep[x.p.nom] : x.on }; });
     });
     renderBrands();
@@ -272,7 +330,7 @@
       c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
       return { miss: [] };
     }
-    var cd = CardGen.cardData(x.p, brandFor(x.p.factory));
+    var cd = CardGen.cardData(x.p, brandFor(x.p.factory), Match.collectionFor(x.p, COLLS));
     CardGen.render(c, img, cd.data);
     return cd;
   }
@@ -281,13 +339,17 @@
     $('resBox').hidden = !ITEMS.length;
     var n = 0;
     $('res').innerHTML = ITEMS.map(function (it, i) {
-      var head = '<div class="file"><b>' + esc(it.file) + '</b>' + (it.note ? ' — <span class="note">' + esc(it.note) + '</span>' : '') + '</div>';
-      if (!it.list.length) return head + '<p class="tag bad">Товар не найден. Проверьте артикул в имени файла или что товар есть в таблице «Каталог».</p>';
+      var src = it.reg ? ' · <a href="' + esc(it.reg.page) + '" target="_blank" rel="noopener">страница завода</a>, скачано ' + esc(it.reg.downloaded) : '';
+      var head = '<div class="file"><b>' + esc(it.file) + '</b>' + src + (it.note ? ' — <span class="note">' + esc(it.note) + '</span>' : '') +
+        (it.warn ? '<br><span class="tag bad">' + esc(it.warn) + '</span>' : '') + '</div>';
+      if (!it.reg) return head + '<p class="tag bad">Фото не с сайта завода (нет в реестре)</p>';
+      if (!it.list.length) return head + '<p class="tag bad">Товар не найден в таблице «Каталог».</p>';
       return head + '<div class="grid">' + it.list.map(function (x, j) {
         if (x.on) n++;
         return '<div class="tile' + (x.on ? '' : ' off') + '" data-i="' + i + '" data-j="' + j + '"><div class="cv"></div><div class="b">' +
           '<div class="t">' + esc(x.p.nom) + '</div>' +
-          '<span class="tag">' + esc(x.p.factory) + '</span><span class="tag">' + esc(x.p.coll) + '</span><div class="miss"></div>' +
+          '<span class="tag">' + esc(x.p.factory) + '</span><span class="tag">' + esc(x.p.coll) + '</span>' +
+          (x.p.artInNom ? '' : '<span class="tag bad">артикул ' + esc(x.p.artFull) + ' не из этой номенклатуры</span>') + '<div class="miss"></div>' +
           '<label class="chk"><input type="checkbox" data-on="1"' + (x.on ? ' checked' : '') + '> скачать</label></div></div>';
       }).join('') + '</div>';
     }).join('');
@@ -321,7 +383,8 @@
 
   $('zip').onclick = function () {
     var picked = [];
-    ITEMS.forEach(function (it) { it.list.forEach(function (x) { if (x.on && x.canvas) picked.push(x); }); });
+    // в архив попадают только карточки из фото реестра
+    ITEMS.forEach(function (it) { if (it.reg) it.list.forEach(function (x) { if (x.on && x.canvas) picked.push(x); }); });
     if (!picked.length) { toast('Ничего не отмечено'); return; }
     var btn = this; btn.disabled = true; btn.textContent = 'Собираю…';
     var zip = new JSZip(), names = {};
@@ -339,7 +402,9 @@
       .then(function () { btn.disabled = false; btn.textContent = 'Скачать отмеченные (ZIP)'; });
   };
 
-  CardGen.init().then(loadData);
+  // логотипы заводов загружаем заранее, иначе на карточке вместо логотипа будет текст
+  var logos = Object.keys(BR).map(function (k) { return CardGen.asset(BR[k].logo); });
+  Promise.all([CardGen.init(), loadLocal()].concat(logos)).then(loadData);
 })();
 </script>
 </body>

@@ -6,6 +6,9 @@
  * Один артикул бывает у нескольких строк (разная толщина, коллекция) — карточка нужна каждой.
  * Если артикул совпал у разных заводов, решает подсказка в имени файла или шаблон артикула
  * (у Эггера EPL/EHL/EL/EC/EBL + цифры, у AGT — PRK + цифры), иначе выбирает человек.
+ *
+ * Фото с сайта завода берутся из реестра photos/manifest.json: там завод и артикул записаны
+ * со страницы завода, и товар ищется по ним (matchRegistered), а не по имени файла.
  */
 (function (root) {
   'use strict';
@@ -94,7 +97,7 @@
       COLS[k].some(function (name) { var i = head.indexOf(name); if (i >= 0) { idx[k] = i; return true; } });
     });
     function cell(r, k) { return idx[k] >= 0 ? norm(r[idx[k]]) : ''; }
-    var inherit = {}, out = [];
+    var out = [];
     rows.slice(1).forEach(function (r) {
       var nom = cell(r, 'nom'); if (!nom) return;
       var coll = cell(r, 'coll'), spec = cell(r, 'spec');
@@ -104,21 +107,20 @@
       if (cl) sp.cl = cl;
       if (/^[+да]|^(yes|true|1)$/i.test(ch)) sp.ch = true;
       else if (/^[-—нет]|^(no|false|0)$/i.test(ch)) sp.ch = false;
-      // в коллекции характеристики одинаковы — хватает одной заполненной строки
-      var key = (cell(r, 'factory') + '|' + coll + '|' + spec).toLowerCase();
-      var inh = inherit[key] || (inherit[key] = {});
-      ['th', 'cl', 'ch'].forEach(function (f) {
-        if (sp[f] === undefined && inh[f] !== undefined) sp[f] = inh[f];
-        if (sp[f] !== undefined && inh[f] === undefined) inh[f] = sp[f];
-      });
+      // Пустую толщину/класс/фаску не берём у соседних строк коллекции: чего нет у декора,
+      // того значка нет (правило: не «по аналогии с коллекцией»).
       var art = cell(r, 'art');
       var artMain = art === '—' ? '' : art.split(/\s+/)[0];
+      var key = up(artMain).replace(/[^0-9A-Z]/g, '');
       out.push({
         sheet: sheet || '', factory: cell(r, 'factory'), coll: coll, spec: spec,
         art: artMain, artFull: art === '—' ? '' : art, nom: nom,
         decor: cell(r, 'decor') || stripColl(decorFrom(nom, art), coll),
         specs: sp,
-        key: up(artMain).replace(/[^0-9A-Z]/g, ''),
+        key: key,
+        // артикул из колонки «Артикул» есть в самой номенклатуре? Нет — строка каталога под подозрением
+        // (пример: «…C031… Дуб Атлас» с артикулом К476 — фото К476 попало бы на другой декор)
+        artInNom: !key || up(nom).replace(/[^0-9A-Z]/g, '').indexOf(key) >= 0,
         side: (art.match(/\s(L|R)$/i) || nom.match(/\((Left|Right)\)/i) || [])[1],
       });
     });
@@ -169,6 +171,13 @@
       found = products.filter(function (p) {
         return p.key && p.key.length >= 5 && toks.some(function (t) { return t.length >= 5 && p.key.indexOf(t) === 0; });
       });
+      // хвост должен вести к одному артикулу: «EC102» не должен поймать и EC1027, и EC1028
+      var keys = {};
+      found.forEach(function (p) { keys[p.key.replace(/F2C[LR]$/, '')] = 1; });
+      if (Object.keys(keys).length > 1) {
+        return { list: found.map(function (p) { return { p: p, on: false }; }),
+          note: 'по началу артикула подходят разные товары — отметьте нужный', warn: '' };
+      }
     }
     var byName = false;
     if (!found.length) {
@@ -194,17 +203,60 @@
       if (s2.length) found = s2;
     }
 
-    var factories = {};
-    found.forEach(function (p) { factories[p.factory] = 1; });
+    return decide(found, byName);
+  }
+
+  /** Нормализованное название декора для сравнения: «Дуб Вуд-фьорд Белый» = «дуб вуд фьорд белый». */
+  function decorKey(s) {
+    return String(s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^0-9a-zа-я]+/g, ' ').trim();
+  }
+
+  /** Сразу отмечаем карточки только когда ошибиться нельзя; иначе выбирает человек. */
+  function decide(found, byName) {
+    var factories = {}, decors = {};
+    found.forEach(function (p) { factories[p.factory] = 1; decors[decorKey(p.decor)] = 1; });
     var many = Object.keys(factories).length > 1;
+    // один артикул у разных декоров одного завода (Свисс Кроно 3280: «Дуб Джереми» и «Дуб Монталь»)
+    var manyDecors = !many && Object.keys(decors).length > 1;
+    var badArt = found.some(function (p) { return !p.artInNom; });
     // по одному названию без артикула уверенности меньше: сразу выбираем, только если вариант один
-    var sure = byName ? found.length === 1 : !many;
+    var sure = (byName ? found.length === 1 : !many) && !manyDecors;
     return {
-      list: found.map(function (p) { return { p: p, on: sure }; }),
+      list: found.map(function (p) { return { p: p, on: sure && p.artInNom }; }),
       note: many ? 'артикул есть у нескольких заводов — отметьте нужный'
+          : manyDecors ? 'у этого артикула в каталоге разные декоры — отметьте нужный'
           : byName && !sure ? 'нашёл по названию несколько товаров — отметьте нужные'
           : byName ? 'нашёл по названию декора, без артикула' : '',
+      warn: badArt ? 'в каталоге артикул не совпадает с номенклатурой — такую строку не отмечаю, проверьте каталог' : '',
     };
+  }
+
+  /**
+   * Товары для фото из реестра (photos/manifest.json). Завод и артикул записаны со страницы завода,
+   * имя файла не важно. Если у артикула несколько декоров — сужаем по названию декора со страницы.
+   */
+  function matchRegistered(entry, products) {
+    var key = up(entry.art).replace(/[^0-9A-Z]/g, '');
+    var found = products.filter(function (p) { return p.factory === entry.factory && key && p.key === key; });
+    if (!found.length && entry.decor) {
+      var d = decorKey(entry.decor);
+      found = products.filter(function (p) { return p.factory === entry.factory && decorKey(p.decor) === d; });
+    }
+    if (entry.decor && found.length > 1) {
+      var dk = decorKey(entry.decor);
+      var same = found.filter(function (p) { var pk = decorKey(p.decor); return pk && (dk.indexOf(pk) >= 0 || pk.indexOf(dk) >= 0); });
+      if (same.length) found = same;
+    }
+    if (!found.length) return { list: [], note: 'товара с этим артикулом завода нет в таблице «Каталог»' };
+    return decide(found, false);
+  }
+
+  /** Строка справочника коллекций (data/collections.json) для товара: точное совпадение завода и коллекции. */
+  function collectionFor(p, colls) {
+    for (var i = 0; i < (colls || []).length; i++) {
+      if (colls[i].factory === p.factory && colls[i].collection === p.coll) return colls[i];
+    }
+    return null;
   }
 
   /** Имя файла для бота: номенклатура без знаков, запрещённых в именах файлов. */
@@ -215,6 +267,7 @@
   var api = {
     parseCSV: parseCSV, productsFromRows: productsFromRows, match: match, fileNameFor: fileNameFor,
     specsFromLine: specsFromLine, decorFrom: decorFrom, hintedFactories: hintedFactories, up: up,
+    matchRegistered: matchRegistered, collectionFor: collectionFor, decorKey: decorKey,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.Match = api;

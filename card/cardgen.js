@@ -5,6 +5,10 @@
  * Весь текст рисуется из данных товара и настроек бренда и всегда вписывается в отведённое место:
  * если строка не помещается — уменьшается шрифт, а не вылезает за рамку.
  * Из картинок берутся только логотип и три значка без текста (вода, фаска, замок).
+ *
+ * Откуда значения: толщина, класс, фаска — строка таблицы «Каталог»; AC, замок, влагостойкость,
+ * «Сделано в России» — строка коллекции из data/collections.json (с официального сайта завода,
+ * источник записан там же). Настройки завода (brands.js) — только оформление: логотип, заголовок, подписи.
  */
 (function (root) {
   'use strict';
@@ -13,22 +17,9 @@
   var CREAM = '#F5F6EC', GOLD = '#F7D058', NAVY = '#112C47', TITLE = '#354D67', GREEN = '#0B7A0B';
   var DIR = root.CARD_DIR || './card/';
 
-  /** Настройки брендов по умолчанию — только то, что есть на готовых карточках владельца. */
+  /** Оформление по умолчанию. Характеристик здесь нет — они только из data/collections.json. */
   var DEFAULT_BRANDS = {
-    'Эггер Гагарин': {
-      logo: 'logo-egger.png', name: 'ЭГГЕР', madeInRussia: true,
-      title: '{art} {decor}',
-      extraTop: 'Класс Эко', extraBottom: 'Безопасности', extraValue: 'E1', extraGreen: true,
-      water: 'Влагостойкий', lock: 'CLIC it',
-      bevelYes: 'С фаской', bevelNo: 'Без Фаски',
-    },
-    'Ultrablack': {
-      logo: '', name: 'ULTRABLACK', madeInRussia: true,
-      title: 'Ultrablack {th}мм {decor}',
-      extraTop: 'Технология', extraBottom: 'O.R.C.A.', extraValue: 'O.R. C.A.', extraGreen: false,
-      water: 'Водостойкий', lock: 'TwinClick',
-      bevelYes: 'Фаска V4|с 4-х сторон', bevelNo: 'Без Фаски',
-    },
+    'Эггер Гагарин': { logo: 'logo-egger.png', name: 'ЭГГЕР', title: '{art} {decor}', bevelYes: 'С фаской', bevelNo: 'Без Фаски' },
   };
 
   var AC_BY_CLASS = { 31: 'AC3', 32: 'AC4', 33: 'AC5', 34: 'AC6' };
@@ -123,26 +114,55 @@
       .replace(/\s+/g, ' ').trim();
   }
 
+  /** «влагостойкая поверхность» → ['Влагостойкая', 'поверхность']: подпись в две строки. */
+  function twoLines(text) {
+    var w = String(text || '').trim().split(/\s+/).filter(Boolean);
+    if (!w.length) return [];
+    w[0] = w[0].charAt(0).toUpperCase() + w[0].slice(1);
+    if (w.length < 2) return w;
+    var half = Math.ceil(w.length / 2);
+    return [w.slice(0, half).join(' '), w.slice(half).join(' ')];
+  }
+
   /**
-   * Что нарисовать для товара. Возвращает { data } или { error } — чего не хватает.
-   * brand — настройки бренда (из DEFAULT_BRANDS или сохранённые в админке).
+   * Что нарисовать для товара. Возвращает { data, miss } — miss: каких значков нет и почему.
+   * brand — оформление завода; coll — строка коллекции из data/collections.json (или null).
+   * Чего нет в источнике — того значка нет на карточке. Ничего не придумываем и не выводим из класса.
    */
-  function cardData(p, brand) {
-    // Чего нет в данных — того значка просто нет на карточке. Ничего не придумываем.
+  function cardData(p, brand, coll) {
     brand = brand || { name: p.factory || '' };
-    var s = p.specs || {};
-    var miss = [];
-    if (!s.th) miss.push('толщина');
-    if (!s.cl) miss.push('класс');
-    if (s.ch !== true && s.ch !== false) miss.push('фаска');
-    if (!brand.lock) miss.push('замок');
-    if (!brand.water) miss.push('влагостойкость');
+    var s = p.specs || {}, miss = [];
+    var th = s.th, cl = s.cl, ch = s.ch;
+    if (coll && coll.thickClass) {
+      // завод — главный источник: значение каталога, которое он опровергает, не рисуем
+      var src = coll.thickClass.split('/'), clash = false;
+      if (src[0] && th && String(th) !== src[0]) { miss.push('толщина (каталог ' + th + ', завод ' + src[0] + ')'); th = 0; clash = true; }
+      if (src[1] && cl && String(cl) !== src[1]) { miss.push('класс (каталог ' + cl + ', завод ' + src[1] + ')'); cl = 0; clash = true; }
+      if (clash) coll = null;
+    }
+    if (coll && coll.bevel && (coll.bevel === '+' || coll.bevel === '-')) ch = coll.bevel === '+';
+    if (!th) miss.push('толщина');
+    if (!cl) miss.push('класс');
+    if (ch !== true && ch !== false) miss.push('фаска');
+    if (!coll) miss.push('нет строки коллекции в data/collections.json — AC, замок, влагостойкость, страна');
+
+    var ac = '';
+    if (coll && coll.ac) {
+      if (AC_BY_CLASS[cl] === 'AC' + coll.ac) ac = 'AC' + coll.ac;
+      else miss.push('AC' + coll.ac + ' не сходится с ' + (cl || '?') + ' классом');
+    } else if (coll) miss.push('AC');
+    var lock = coll && coll.lock || '';
+    if (coll && !lock) miss.push('замок');
+    var water = !coll ? [] : coll.waterHours ? ['Влагостойкость', coll.waterHours + ' ч'] : twoLines(coll.waterNote);
+    if (coll && !water.length) miss.push('влагостойкость');
+    var extra = brand.extraValue && brand.extraSource ? brand : null;   // 4-й значок — только с источником
+
     return { miss: miss, data: {
       title: titleOf(brand.title, p),
-      th: s.th ? String(s.th) : '', cl: s.cl ? String(s.cl) : '',
-      ac: s.ac || AC_BY_CLASS[s.cl] || '',
-      bevel: s.ch === true ? true : s.ch === false ? false : null,
-      brand: brand,
+      th: th ? String(th) : '', cl: cl ? String(cl) : '', ac: ac,
+      bevel: ch === true ? true : ch === false ? false : null,
+      lock: lock, water: water, madeInRussia: !!(coll && coll.country === 'Россия'),
+      extra: extra, brand: brand,
     } };
   }
 
@@ -152,10 +172,10 @@
     if (d.th) list.push({ kind: 'th', below: ['Толщина', d.th + 'мм'] });
     if (d.cl) list.push({ kind: 'cl', above: ['Класс Нагрузки', d.cl + ' Класс'] });
     if (d.ac) list.push({ kind: 'ac', below: ['Износостойкость', d.ac + ' Класс'] });
-    if (b.extraValue) list.push({ kind: 'extra', above: [b.extraTop, b.extraBottom] });
-    if (b.water) list.push({ kind: 'water', below: [b.water] });
+    if (d.extra) list.push({ kind: 'extra', above: [b.extraTop, b.extraBottom] });
+    if (d.water.length) list.push({ kind: 'water', below: d.water });
     if (d.bevel !== null) list.push({ kind: 'bevel', above: String(d.bevel ? b.bevelYes || 'С фаской' : b.bevelNo || 'Без Фаски').split('|') });
-    if (b.lock) list.push({ kind: 'lock', below: [b.lock] });
+    if (d.lock) list.push({ kind: 'lock', below: [d.lock] });
     // подписи чередуются: над значком / под значком — как в шаблоне
     list.forEach(function (it, i) {
       var txt = it.above || it.below;
@@ -233,7 +253,7 @@
     else fitText(g, b.name || '', 4 + pw / 2, ph / 2 + 2, pw - 50, 'normal', '900', 44, 20, '#1b1b1b');
 
     // «Сделано в России» — справа над панелью
-    if (b.madeInRussia && images['made-in-russia.png']) g.drawImage(images['made-in-russia.png'], 812, 690);
+    if (d.madeInRussia && images['made-in-russia.png']) g.drawImage(images['made-in-russia.png'], 812, 690);
 
     // нижняя панель
     roundRect(g, 3, 862, W - 6, H, 74, 74, 0, 0);
