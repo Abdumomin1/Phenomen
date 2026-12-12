@@ -237,20 +237,17 @@
 
     var b = d.brand;
 
-    // плашка бренда — слева сверху
-    var logo = b.logoImg || (b.logo ? images[b.logo] : null);
-    g.font = font('normal', '900', 44);
-    var nameW = logo ? Math.min(logo.width, 420) : Math.min(520, g.measureText(b.name || '').width);
-    var pw = Math.max(200, nameW + 66), ph = 100;
-    roundRect(g, 4 - 40, -40, pw + 40, ph + 40, 0, 0, 54, 54);
-    g.fillStyle = CREAM; g.fill(); g.lineWidth = 6; g.strokeStyle = GOLD; g.stroke();
+    // Плашка с логотипом — только официальный логотип завода (logoSource — откуда он взят).
+    // Логотипа без источника, текста вместо логотипа и логотипа, загруженного на странице, нет.
+    var logo = b.logo && b.logoSource ? images[b.logo] : null;
     if (logo) {
-      // свой логотип может быть любого размера — вписываем в плашку
+      var pw = Math.max(200, Math.min(logo.width, 420) + 66), ph = 100;
+      roundRect(g, 4 - 40, -40, pw + 40, ph + 40, 0, 0, 54, 54);
+      g.fillStyle = CREAM; g.fill(); g.lineWidth = 6; g.strokeStyle = GOLD; g.stroke();
       var lk = Math.min(1, (pw - 50) / logo.width, (ph - 24) / logo.height);
       var lw = logo.width * lk, lh = logo.height * lk;
       g.drawImage(logo, 4 + (pw - lw) / 2, (ph - lh) / 2, lw, lh);
     }
-    else fitText(g, b.name || '', 4 + pw / 2, ph / 2 + 2, pw - 50, 'normal', '900', 44, 20, '#1b1b1b');
 
     // «Сделано в России» — справа над панелью
     if (d.madeInRussia && images['made-in-russia.png']) g.drawImage(images['made-in-russia.png'], 812, 690);

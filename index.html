@@ -215,11 +215,9 @@
   ];
   var BR = JSON.parse(JSON.stringify(window.BRANDS));
   try { var saved = JSON.parse(store('maff_brands') || 'null'); if (saved) Object.keys(saved).forEach(function (k) { BR[k] = Object.assign({}, BR[k] || {}, saved[k]); }); } catch (e) {}
-  var LOGOS = {};   // завод → Image (свой логотип, загружен на странице)
 
   function brandFor(f) {
     var b = Object.assign({}, BR[f] || { name: f, title: '{art} {decor}' });
-    if (LOGOS[f]) b.logoImg = LOGOS[f];
     return b;
   }
   function saveBrands() {
@@ -237,7 +235,7 @@
         '<div class="form">' + FIELDS.map(function (x) {
           return '<div><label>' + esc(x[1]) + '</label><input type="text" data-k="' + x[0] + '" value="' + esc(b[x[0]] || '') + '"></div>';
         }).join('') +
-        '<div><label>Логотип (PNG)</label><input type="file" accept="image/png,image/webp,image/jpeg" data-logo="1"></div></div>' +
+        '</div>' +
         '<label class="chk"><input type="checkbox" data-k="extraGreen"' + (b.extraGreen ? ' checked' : '') + '> 4-й значок зелёным</label>' +
         '</details>';
     }).join('');
@@ -246,11 +244,6 @@
     var d = e.target.closest('details'); if (!d) return;
     var f = d.dataset.f, k = e.target.dataset.k;
     BR[f] = BR[f] || {};
-    if (e.target.dataset.logo) {
-      var file = e.target.files[0]; if (!file) return;
-      var im = new Image(); im.onload = function () { LOGOS[f] = im; redrawAll(); }; im.src = URL.createObjectURL(file);
-      return;
-    }
     if (!k) return;
     BR[f][k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value;
     saveBrands(); clearTimeout(renderBrands.h); renderBrands.h = setTimeout(redrawAll, 250);
