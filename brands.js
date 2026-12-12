@@ -37,10 +37,15 @@ window.BRANDS = {
   },
   'Кроношпан Егорьевск': { name: 'KRONOSPAN', title: '{art} {decor}' },
   'Кроношпан Сморгонь': { name: 'KRONOSPAN', title: '{art} {decor}' },
-  'AGT': { name: 'AGT', title: '{art} {decor}' },
+  'AGT': {
+    // Файл прислал владелец 12.12.2026, совпадает с логотипом в шапке agt.com.tr (сверено по снимку сайта).
+    logo: 'logo-agt.png', logoSource: 'https://www.agt.com.tr/', name: 'AGT', title: '{art} {decor}',
+  },
   'Кронотекс': { name: 'KRONOTEX', title: '{art} {decor}' },
   'Кронопол': { name: 'KRONOPOL', title: '{art} {decor}' },
   'Бамонт': {
+    // Логотип не подключён: в файле владельца подпись «Завод ламинированных полов», а на jossbeaumont.ru
+    // сейчас «Завод ламинированных деревянных полов». Исходник — docs/logo-candidates/joss-beaumont.png.
     name: 'JOSS BEAUMONT', title: '{coll} {decor}',
     // E0 есть на jossbeaumont.ru, но сайт описывает новую партию (34 класс). Партии Maff старше (33 класс),
     // поэтому E0 для них не подтверждён. Решение владельца 12.12.2026.
