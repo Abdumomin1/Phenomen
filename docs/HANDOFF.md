@@ -1,6 +1,6 @@
 # Передача работы — генератор карточек (12.12.2026)
 
-Ветка `claude/official-photos-and-specs`, в `main` **не влита**: GitHub Pages пока показывает старую версию.
+Работа веток `claude/official-photos-and-specs` и `claude/affectionate-hopper-54ejtq` влита в `main` 12.12.2026 (решение владельца).
 
 ## Сделано
 - Правило: фото только с официального сайта завода. Реестр `photos/manifest.json`, запись — `tools/add_photo.py`.
@@ -11,7 +11,7 @@
 - Окружению открыты сайты: www.egger-russia.ru, jossbeaumont.ru, www.kronotex.ru, swisskrono.ru.
 
 ## Открыто
-1. Влить ветку в `main` — по решению владельца.
+1. ~~Влить ветку в `main`~~ — сделано 12.12.2026.
 2. Фото для 120 карточек промо-пакета (`maff-dealer-promo/exports/ready_2026-12-12` собран из фото с Диска,
    по новому правилу их надо заменить). Нужен доступ к сайтам AGT, Ultrafloor (ultradecor.com), Kronopol.
    У Kronospan нет официального сайта в `data/sites.json` — спросить у владельца.
