@@ -99,6 +99,18 @@
     roundRect(g, x, y, w, h, 46, 17, 46, 46);
     g.lineWidth = 6; g.strokeStyle = NAVY; g.stroke();
   }
+  /**
+   * Доски на карточке — вертикально. Горизонтальное фото (шире, чем выше: у Эггера доски лежат
+   * поперёк) поворачивается на 90°. Файл реестра не меняется — поворот только при рисовании.
+   */
+  function upright(img) {
+    if (!img || img.width <= img.height) return img;
+    var c = document.createElement('canvas');
+    c.width = img.height; c.height = img.width;
+    var g = c.getContext('2d');
+    g.translate(c.width, 0); g.rotate(Math.PI / 2); g.drawImage(img, 0, 0);
+    return c;
+  }
   function drawCover(g, img, x, y, w, h) {
     var k = Math.max(w / img.width, h / img.height);
     var sw = w / k, sh = h / k;
@@ -233,7 +245,7 @@
     var g = canvas.getContext('2d');
     g.imageSmoothingQuality = 'high';
     g.fillStyle = '#ddd'; g.fillRect(0, 0, W, H);
-    if (photo) drawCover(g, photo, 0, 0, W, H);
+    if (photo) drawCover(g, upright(photo), 0, 0, W, H);
 
     var b = d.brand;
 
@@ -297,7 +309,7 @@
 
   root.CardGen = {
     W: W, H: H, DEFAULT_BRANDS: DEFAULT_BRANDS, AC_BY_CLASS: AC_BY_CLASS,
-    init: init, asset: asset, cardData: cardData, titleOf: titleOf, iconsFor: iconsFor,
+    init: init, asset: asset, upright: upright, cardData: cardData, titleOf: titleOf, iconsFor: iconsFor,
     render: render, scaled: scaled, encode: encode, drawCover: drawCover,
   };
 })(window);
